@@ -1,0 +1,84 @@
+{
+  "id": "DONKI-FLR-2024-05-08_2024-05-12",
+  "sourceUrl": "https://ccmc.gsfc.nasa.gov/DONKI-API/get/FLR?startDate=2024-05-08&endDate=2024-05-12",
+  "aboutUrl": "https://ccmc.gsfc.nasa.gov/tools/DONKI/",
+  "retrieved": "2026-11-14",
+  "archived": true,
+  "quality": "prototyping and research context",
+  "dateRange": {
+    "start": "2024-05-08",
+    "end": "2024-05-12",
+    "timezone": "UTC"
+  },
+  "recordCount": 76,
+  "uniqueRecordCount": 76,
+  "classCounts": {
+    "M": 67,
+    "X": 9
+  },
+  "topClass": "X5.8",
+  "topRecordId": "2024-05-11T01:10:00-FLR-001",
+  "topPeakTime": "2024-05-11T01:23Z",
+  "units": "Count of returned catalog records; catalog flare-class strings; event times in UTC",
+  "snapshotFile": "data/donki-flares-2024-05-08-12.json",
+  "snapshotSha256": "cdd4fbbe90b34e1563002f03f164ee444c5fb53b40ebea619ddd5a26bdb85ffa",
+  "interpretation": "A dated archive-reading challenge: select the strongest class in the displayed records or choose which archived report to transmit first. Counts describe this retrieved catalog snapshot only, not every solar flare. This is not current Mars weather, a radiation dose, or a reason to change present crew safety limits.",
+  "records": [
+    {
+      "id": "2024-05-09T14:01:00-FLR-001",
+      "flrID": "2024-05-09T14:01:00-FLR-001",
+      "classType": "M1.0",
+      "beginTime": "2024-05-09T14:01Z",
+      "peakTime": "2024-05-09T14:05Z",
+      "endTime": "2024-05-09T14:09Z",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        "GOES-P: EXIS 1.0-8.0"
+      ],
+      "versionId": 1,
+      "sourceUrl": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30637/-1"
+    },
+    {
+      "id": "2024-05-08T22:05:00-FLR-001",
+      "flrID": "2024-05-08T22:05:00-FLR-001",
+      "classType": "M9.8",
+      "beginTime": "2024-05-08T22:05Z",
+      "peakTime": "2024-05-08T22:27Z",
+      "endTime": "2024-05-08T23:12Z",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        "GOES-P: EXIS 1.0-8.0"
+      ],
+      "versionId": 3,
+      "sourceUrl": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30603/-1"
+    },
+    {
+      "id": "2024-05-08T01:33:00-FLR-001",
+      "flrID": "2024-05-08T01:33:00-FLR-001",
+      "classType": "X1.0",
+      "beginTime": "2024-05-08T01:33Z",
+      "peakTime": "2024-05-08T01:41Z",
+      "endTime": "2024-05-08T01:48Z",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        "GOES-P: EXIS 1.0-8.0"
+      ],
+      "versionId": 2,
+      "sourceUrl": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30548/-1"
+    },
+    {
+      "id": "2024-05-11T01:10:00-FLR-001",
+      "flrID": "2024-05-11T01:10:00-FLR-001",
+      "classType": "X5.8",
+      "beginTime": "2024-05-11T01:10Z",
+      "peakTime": "2024-05-11T01:23Z",
+      "endTime": "2024-05-11T01:39Z",
+      "catalog": "M2M_CATALOG",
+      "instruments": [
+        "GOES-P: EXIS 1.0-8.0"
+      ],
+      "versionId": 3,
+      "sourceUrl": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30711/-1"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "member": "Ansh / Task Stage5 manual challenge integration",
+  "commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+  "source_branch": "origin/ansh/design",
+  "retrieved_utc": "2026-11-15",
+  "status": "Source frozen after Stage5 model and UI integration; checks bind local file hashes without claiming deployment or native speaker validation.",
+  "scope": "Approved manual diagnosis, patch, oxygen and heater challenge; Task retains campaign entry/exit, actor, resources, journal, checkpoints, existing NASA milestone photos and homecoming.",
+  "limits": "Imported NASA provenance retained from member source; no integration-time network retrieval or independent source re-review. Soyuz photo shows spacecraft, not hole; Huygens photo shows blanket, not heater. Audio is original procedural game feedback, not NASA audio. Game values are invented normalized balance.",
+  "files": [
+    {
+      "git_path": "web/stage5-challenge/demo.js",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "c8713b0305cb193574078daf2722ab5baf6c6fb211830c50f17a04a43a5381d6",
+      "local": "web/red-horizon/stage5-challenge.js",
+      "local_sha256": "cc9fd58b3b4122a1f22c00b436644ebf8b76a13bc90259fd4b3029f6e8ab570f",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/draw.js",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "b279187f388aa9e370ecfa406418ddf4457c78ead6db48bc9cae07d8924e35ec",
+      "local": "web/red-horizon/stage5-challenge-draw.js",
+      "local_sha256": "2cc458fc5dc7433cb35d750dbf0a2fac3438e04b2202b2e67adf0fdca3ba0a48",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/media.js",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "57cc585601ec28ae1ba58daa2277c2b5a126f9cc9d47e31c7a7faf55d475b74c",
+      "local": "web/red-horizon/stage5-challenge-media.js",
+      "local_sha256": "c88b6cb01a81ad3cfc92f701a3b60c897ae2ca69e1d384cf3f5dcced51e494ae",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/sound.js",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "3d48fb13ff00d1d8a7584d181239ebc86fed7543258854a5515af77a1ce54d8b",
+      "local": "web/red-horizon/stage5-challenge-audio.js",
+      "local_sha256": "3d48fb13ff00d1d8a7584d181239ebc86fed7543258854a5515af77a1ce54d8b",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/science-sources.json",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "5e9ac7727675918a97a3a345b31966be0ca8ff2cfec113a96a9c4eef4d3e7cb5",
+      "local": "web/red-horizon/data/stage5-challenge-science.json",
+      "local_sha256": "1ee03ae16cdea19aecf7fc4144ecd9c6075929078f41931d699e4dfd04f63373",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/science-sources.json",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "5e9ac7727675918a97a3a345b31966be0ca8ff2cfec113a96a9c4eef4d3e7cb5",
+      "local": "game/RedHorizon/datafiles/stage5-challenge-science.json",
+      "local_sha256": "247daa8d4b15d74c4340f59d50cbf5990d3c03813504823cf5afb2d79d522a9d",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "game/Stage5Challenge/scripts/scr_leak_demo/scr_leak_demo.gml",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "295458b584d48a66ff06128af565d165d3b108c531584eba58c01b6700c25266",
+      "local": "game/RedHorizon/scripts/scr_leak_demo/scr_leak_demo.gml",
+      "local_sha256": "afd5ae22c9791b99b02f98937965bb93175a5cb6acf6023afd51ac02101333af",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "game/Stage5Challenge/scripts/scr_leak_demo_draw/scr_leak_demo_draw.gml",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "755656a8a2ab6810d6892d27cdb2018aab00896f39ffd2e5257477bdd02677b5",
+      "local": "game/RedHorizon/scripts/scr_leak_demo_draw/scr_leak_demo_draw.gml",
+      "local_sha256": "9341080794495c2c5e289b4b75136fa6ed38ac3c42edb8bd03a974ee048c00f1",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "game/Stage5Challenge/scripts/scr_leak_demo_tests/scr_leak_demo_tests.gml",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "ba456b260d6964b5ca24b35f143ed57e3f18b0f5d89d382cc99560e8f2fb5229",
+      "local": "game/RedHorizon/scripts/scr_leak_challenge_tests/scr_leak_challenge_tests.gml",
+      "local_sha256": "9e64e862b6f914e9b3f67bc1df1fc11927caeef3d05b0622948b8053e8c79766",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/assets/nasa/credits.json",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "2ac13d01d6a5857f3fa98fc7595d3133529921d691d1895b9666cd2c3513ec2b",
+      "local": "web/red-horizon/nasa-media/stage5-photo-credits.json",
+      "local_sha256": "fc370aff608d86b40c935bb3a9f291e83776c0ff71f576ee57ae96d7366ba5e4",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "game/Stage5Challenge/datafiles/nasa/credits.json",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "2ac13d01d6a5857f3fa98fc7595d3133529921d691d1895b9666cd2c3513ec2b",
+      "local": "game/RedHorizon/datafiles/stage5-photo-credits.json",
+      "local_sha256": "4d186769d49c42c02b5acca5a43663ff29dfe90cebd2f8d71791d419e04014b4",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/assets/nasa/soyuz.jpg",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "9c36419d3d483e6fe8a53cca99a8960524c675cfc8d711fc51ffca4e063bc4e7",
+      "local": "web/red-horizon/nasa-media/stage5-soyuz.jpg",
+      "local_sha256": "9c36419d3d483e6fe8a53cca99a8960524c675cfc8d711fc51ffca4e063bc4e7",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "game/Stage5Challenge/datafiles/nasa/soyuz.jpg",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "9c36419d3d483e6fe8a53cca99a8960524c675cfc8d711fc51ffca4e063bc4e7",
+      "local": "game/RedHorizon/datafiles/stage5-soyuz.jpg",
+      "local_sha256": "9c36419d3d483e6fe8a53cca99a8960524c675cfc8d711fc51ffca4e063bc4e7",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/assets/nasa/oxygen.jpg",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "9aaab67b7726bb36611403ba4a3f017044e7ddb36bd8334102b9c7152ad39dcb",
+      "local": "web/red-horizon/nasa-media/stage5-oxygen.jpg",
+      "local_sha256": "9aaab67b7726bb36611403ba4a3f017044e7ddb36bd8334102b9c7152ad39dcb",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "game/Stage5Challenge/datafiles/nasa/oxygen.jpg",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "9aaab67b7726bb36611403ba4a3f017044e7ddb36bd8334102b9c7152ad39dcb",
+      "local": "game/RedHorizon/datafiles/stage5-oxygen.jpg",
+      "local_sha256": "9aaab67b7726bb36611403ba4a3f017044e7ddb36bd8334102b9c7152ad39dcb",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5-challenge/assets/nasa/blanket.jpg",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "9f88a4ca95a8a54bd87da3da82c15c606bd569945a72e45801b37c45d8e85e50",
+      "local": "web/red-horizon/nasa-media/stage5-blanket.jpg",
+      "local_sha256": "9f88a4ca95a8a54bd87da3da82c15c606bd569945a72e45801b37c45d8e85e50",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "game/Stage5Challenge/datafiles/nasa/blanket.jpg",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "9f88a4ca95a8a54bd87da3da82c15c606bd569945a72e45801b37c45d8e85e50",
+      "local": "game/RedHorizon/datafiles/stage5-blanket.jpg",
+      "local_sha256": "9f88a4ca95a8a54bd87da3da82c15c606bd569945a72e45801b37c45d8e85e50",
+      "adaptation": "Task-owned import: flattened local module/media paths, campaign-safe shared actor/UI hooks, or challenge suite naming as applicable; source photographs unchanged."
+    },
+    {
+      "git_path": "web/stage5/stage5.js",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "6c44ca241c5a037dfd71863e9ab6683edbec63e91b311280ce3d474bad30f3a5",
+      "local": "web/red-horizon/stage5.js",
+      "local_sha256": "8c28245b52c44356cbcff3db61ff0d55660b93f62a985e633a8acfefa3a39f38",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "54fb2c2b6f201443249dde7862831a390558a9e4755c7788f6dee600c7ec501a",
+      "adaptation": "Merged base library, retaining Task-only legacy exports; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "game/Stage5Challenge/scripts/scr_stage5/scr_stage5.gml",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "2cc76c3711adcb0b023bab463054aa4a3087944d70549aacfd7642a578860c50",
+      "local": "game/RedHorizon/scripts/scr_stage5/scr_stage5.gml",
+      "local_sha256": "2cc76c3711adcb0b023bab463054aa4a3087944d70549aacfd7642a578860c50",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "bfbc837130a28ddf1c069b67f3d620cccc97e7743b587255ff8e4b97a8abd665",
+      "adaptation": "Queue-aware unlock hook merged into Task base library; legacy exports retained; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "web/stage5-challenge/demo.js",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "c8713b0305cb193574078daf2722ab5baf6c6fb211830c50f17a04a43a5381d6",
+      "local": "web/red-horizon/campaign.js",
+      "local_sha256": "384f57d50e7042b785da58d69ba16ab46f36d238883a36aa1e73b7a89bf1f14c",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "264c3d341c519089a444e16001687a52fec3af408c28ecc8507dcc4fa8e992f4",
+      "adaptation": "Manual challenge host integration; original Task campaign retained; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "web/stage5-challenge/draw.js",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "b279187f388aa9e370ecfa406418ddf4457c78ead6db48bc9cae07d8924e35ec",
+      "local": "web/red-horizon/campaign-draw.js",
+      "local_sha256": "4acdcdb3670bd1ee11200360df70e8bbcd704ecbb7df0d3525603c8649e87c6c",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "4a7574ab5727cec81632654678a96d748a523d9a5601cb1b2df27bf8946961e0",
+      "adaptation": "Challenge drawer invocation integrated with Task campaign art and shared actor; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "web/stage5-challenge/main.js",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "ebc2dc2333b71a353f8c88c0bd71482336aaf1834363ea62d639a23e3b33b7f1",
+      "local": "web/red-horizon/main.js",
+      "local_sha256": "59cb735002fbded8243d168f9434d28091d8bb4169f3dcc2273c9c20fd6212af",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "8edb37fa73f1e98b589807024a3e696af3ae7dfb894a74fcaa8a27a6b3ce4c91",
+      "adaptation": "Station, persistent card and audio host wiring adapted into Task controller; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "web/stage5-challenge/index.html",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "e460aacb1daeee7262526bfe98eec15cb1c8900237e42fbcc85b2df5a08355b7",
+      "local": "web/red-horizon/index.html",
+      "local_sha256": "e9636d3dc4d2c78a1f52f13e808da902417377e529240bda866129e0c1d7c507",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "15c9a98f8d64857290cde9f270c11472e88fc72530babc359ed1752fefd99b8c",
+      "adaptation": "Station and persistent card markup adapted into Task page; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "web/stage5-challenge/style.css",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "2199f1ae8bc987e8fd0deb76eaa4c62c3108793c02b4504bd23dce8984ebaf70",
+      "local": "web/red-horizon/style.css",
+      "local_sha256": "ceccccc860326247ee3d199acb6e0152ef3618074d7d85e425f204acd538648f",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "b312ab34bd37dfb6e5c8a07f633f13365a38e0f0966ab5e4e03976c4a6962a4a",
+      "adaptation": "Station and persistent card styles adapted into Task stylesheet; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "game/Stage5Challenge/objects/obj_stage5/Create_0.gml",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "3ef1eafedba20d6f46b0feb8a5a0e17ed2346ef4ecfb0bec33e248c37c689631",
+      "local": "game/RedHorizon/objects/obj_red_horizon/Create_0.gml",
+      "local_sha256": "62cadb857198565574dd97e533ad22a94d4734222e09647174f5b1e81157725d",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "3ae43b473d91bf2d1dd73df1753d672784e415c88b44b90a7630d98a2228d2c0",
+      "adaptation": "Challenge photo/audio lifetime excerpts adapted into Task controller; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "game/Stage5Challenge/objects/obj_stage5/Step_0.gml",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "8d4e92d4013601dab569201d44335664e540f7a7dffa1dea7142c833a072a83c",
+      "local": "game/RedHorizon/objects/obj_red_horizon/Step_0.gml",
+      "local_sha256": "81578a39db01165faba81dec0ae5ebd44f215f9561fa9fa9a7680508f0c33ca6",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "81c64df1531deff416a589b0f95d7f8a9bbf65bc542fdf792aa92f03ee2b259e",
+      "adaptation": "Manual station and persistent card control excerpts adapted into Task controller; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "game/Stage5Challenge/objects/obj_stage5/CleanUp_0.gml",
+      "source_commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+      "sha256": "c493b4dbf685d581f10c31341d6596be419b6c3d3d09b4ca49d9eeb609c9e3a0",
+      "local": "game/RedHorizon/objects/obj_red_horizon/CleanUp_0.gml",
+      "local_sha256": "a398292afe04f635338b10d29508a1407642f5685577ad72375ad7d8f088ae1e",
+      "task_base_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "task_base_sha256": "912f592f8344968a37c6bb07df9e74ff618d4040fdaab641912faa0ef47b046e",
+      "adaptation": "Challenge photo/audio cleanup excerpt adapted into Task controller; Ansh source is a contributing input, not a wholesale replacement of the Task file."
+    },
+    {
+      "git_path": "game/RedHorizon/objects/obj_red_horizon/Draw_0.gml",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "ef16317fb79a80e581946065232ac8bdecb4ad62fa001e6ac9a8647dc211f9ce",
+      "local": "game/RedHorizon/objects/obj_red_horizon/Draw_0.gml",
+      "local_sha256": "5f6934472c5f3b26b9b91f8e02404033625a709002d4fd6acad9fbd054a1eee8",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    },
+    {
+      "git_path": "game/RedHorizon/scripts/scr_campaign/scr_campaign.gml",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "1987007cbbc779bcad2c9756d64dc3640d9acec652fc04c2d86ba74a679c46af",
+      "local": "game/RedHorizon/scripts/scr_campaign/scr_campaign.gml",
+      "local_sha256": "70216ad534dfcbf4f622e461813500df24dd4b8bdce0d6c3ad96a18d47b86cee",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    },
+    {
+      "git_path": "game/RedHorizon/scripts/scr_campaign_draw/scr_campaign_draw.gml",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "dcfb3c1c2e3cda03f461c70b21b4908d2f854b4f81c961ed9149dd268432f2ba",
+      "local": "game/RedHorizon/scripts/scr_campaign_draw/scr_campaign_draw.gml",
+      "local_sha256": "b10ad2fbf486d908d368b127a2f57871802c3cadc228fb90d66b32880533d774",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    },
+    {
+      "git_path": "game/RedHorizon/scripts/scr_campaign_tests/scr_campaign_tests.gml",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "13acea8d88947b8e713229c3ccadfc5df1809bb81e6c29ffa85f51d4074387ea",
+      "local": "game/RedHorizon/scripts/scr_campaign_tests/scr_campaign_tests.gml",
+      "local_sha256": "15033f832f30010dbc861de7df71ac55fbc3fcd4362a9e42e5b5efe4de46fd1d",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    },
+    {
+      "git_path": "game/RedHorizon/scripts/scr_hands_tests/scr_hands_tests.gml",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "f0ec7b82fdefa711b2feff431a9b1bf23f237d72992967c773307d38b5801a7c",
+      "local": "game/RedHorizon/scripts/scr_hands_tests/scr_hands_tests.gml",
+      "local_sha256": "621f51f7e58284d5fe13353ebdd0193722235d155099495bbec793d1d540ae8c",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    },
+    {
+      "git_path": "game/RedHorizon/scripts/scr_red_horizon/scr_red_horizon.gml",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "1e08701fc4f60fcf6ce3fa0e2bf03bd98f57aec1031915d221b0832a408e0722",
+      "local": "game/RedHorizon/scripts/scr_red_horizon/scr_red_horizon.gml",
+      "local_sha256": "8320161bd5f87d4032e3d243a61893b5c87b1e4f12904e8cd3e5a806388ed7d3",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    },
+    {
+      "git_path": "game/RedHorizon/scripts/scr_stage5_bridge/scr_stage5_bridge.gml",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "8764aae212b4d022bdfc20ba13b98ee50ec569067d6165ee5efa69f6c0243a07",
+      "local": "game/RedHorizon/scripts/scr_stage5_bridge/scr_stage5_bridge.gml",
+      "local_sha256": "18d50275de6e29970e13175c1acec7504537e187b2d622118565f7bf5722ffeb",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    },
+    {
+      "git_path": "game/RedHorizon/scripts/scr_stations/scr_stations.gml",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "b49220b09e195c03f8efa2cd60a97c2bca607194b13652feb65b45036fee6abb",
+      "local": "game/RedHorizon/scripts/scr_stations/scr_stations.gml",
+      "local_sha256": "4d339dfc3a0e00d0b7fc3d6ec4db881a018332aed406d483f18595a47840e36a",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    },
+    {
+      "git_path": "web/red-horizon/engine.js",
+      "source_commit": "3358a2444a848a136c8759782e96064a91db35b6",
+      "sha256": "2e66d9cef80e4805cc528b5851bdb6be9172f067ffb66f83438ef57d221a5bf6",
+      "local": "web/red-horizon/engine.js",
+      "local_sha256": "9c68a729ffe1d7d62845b60040a3be192583fae1d54c47933005f97056a7b5ed",
+      "adaptation": "Task-owned existing campaign adapter modified for approved manual Stage5 integration; source is Task baseline, not an imported Ansh file. Existing member provenance ledgers retained separately."
+    }
+  ]
+}

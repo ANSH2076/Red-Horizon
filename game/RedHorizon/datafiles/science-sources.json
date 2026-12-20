@@ -1,0 +1,43 @@
+{
+  "snapshot_type": "curated educational context, not live telemetry",
+  "retrieved": "2026-11-14",
+  "fictional_model": "Future inhabited Mars base, engine fault, fuel and battery amounts, pixel-space gravity, repair steps, power routing, and compressed air recovery are invented game rules. No NASA record establishes this fictional failure sequence. No astronaut radiation dose is calculated.",
+  "records": [
+    {
+      "id": "NASA Science Mars Facts: Size and Distance; Structure; Atmosphere",
+      "url": "https://science.nasa.gov/mars/facts/",
+      "retrieved": "2026-11-14",
+      "units": "qualitative planetary context",
+      "interpretation": "Mars provides the setting. Surface gravity is weaker than Earth's; responsive platform movement and descent are game assistance, not a flight or biomechanical simulation. The existing human base is fictional."
+    },
+    {
+      "id": "NASA The Fact and Fiction of Martian Dust Storms, 2015-09-18",
+      "url": "https://www.nasa.gov/solar-system/the-fact-and-fiction-of-martian-dust-storms/",
+      "retrieved": "2026-11-14",
+      "units": "qualitative dust, sunlight and thin-atmosphere context",
+      "interpretation": "The following chapter may reduce solar generation through atmospheric/array dust. Wind is not represented as an Earth-strength hurricane. This opening contains no live weather or measured dust values."
+    },
+    {
+      "id": "NASA ECLSS: Oxygen Generation System; Air Revitalization System",
+      "url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+      "retrieved": "2026-11-14",
+      "units": "qualitative life-support engineering description",
+      "interpretation": "Real oxygen generation, CO2 removal, ventilation and pressure control are distinct systems. The spare and air unit illustrate crew-guided life-support maintenance; status bars and repair timing are game values. The future Mars system is not claimed to be flight-qualified ISS hardware."
+    },
+    {
+      "id": "NASA Science InSight solar cleaning experiment: sol 884, 2021-05-22",
+      "url": "https://science.nasa.gov/resource/insights-robotic-arm-helps-remove-solar-panel-dust-trickles-sand-in-the-wind/",
+      "retrieved": "2026-11-14",
+      "units": "dated qualitative mission event",
+      "interpretation": "Archived reference for a later dust-cleaning task. InSight trickled sand near a panel; the game must not describe an astronaut brush repair as that exact historical procedure. Not simulated in this opening."
+    },
+    {
+      "id": "NASA Mars Relay Network: Earth-Mars light time",
+      "url": "https://science.nasa.gov/mars/mars-relay-network/",
+      "retrieved": "2026-11-14",
+      "units": "minutes of one-way signal travel, approximately 3 to 22.4 depending on geometry",
+      "interpretation": "Later Earth-control scenes need asynchronous communication or explicit story-time compression. Nearby crew radio in the opening is local, not an instant Earth response."
+    }
+  ],
+  "art_and_audio": "Original code-native pixel artwork. Procedural suit/equipment-inspired audio. No NASA photographs, voice recordings, or official logo are used in the browser opening."
+}

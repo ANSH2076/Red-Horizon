@@ -1,0 +1,39 @@
+{
+  "checkedUtc": "2026-11-14T13:29:49.801Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "Twelve unique cards have traceable source metadata",
+      "passed": true
+    },
+    {
+      "name": "Offline card and summary JSON match JavaScript exports",
+      "passed": true
+    },
+    {
+      "name": "All source records retain units, date and interpretation",
+      "passed": true
+    },
+    {
+      "name": "Five original photographic JPEGs match recorded bytes and SHA256",
+      "passed": true
+    },
+    {
+      "name": "Photographs fit within the two-megabyte budget",
+      "passed": true
+    },
+    {
+      "name": "Archived DONKI count and unique IDs match the unchanged raw file",
+      "passed": true
+    },
+    {
+      "name": "Class counts, maximum and selected event times are derived from real records",
+      "passed": true
+    }
+  ],
+  "cardCount": 12,
+  "imageCount": 5,
+  "imageBytes": 1637252,
+  "donkiRecordCount": 76,
+  "scienceModuleSha256": "c8d28006a9eea245a5609677e95232aab8e3eb07e422cb66308ea08f2be30c12"
+}

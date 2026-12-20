@@ -1,0 +1,116 @@
+{
+  "normal": {
+    "label": "Normal",
+    "summary": "Wide beacons, steady supplies and roomy drilling routes.",
+    "flight": {
+      "gateRadiusMultiplier": 1,
+      "gustMultiplier": 1,
+      "recoveryDelay": 8,
+      "gateRecoveryDelay": 21
+    },
+    "entrySupplies": {
+      "power": 70,
+      "oxygen": 90,
+      "water": 68,
+      "food": 64,
+      "fuel": 65,
+      "crewHealth": 94,
+      "scienceScore": 0,
+      "battery": 90,
+      "spareParts": 8
+    },
+    "ice": {
+      "pocketCount": 6,
+      "rockCount": 3,
+      "pocketScale": 1,
+      "depthBias": 0
+    },
+    "perfection": {
+      "requireUnassistedLanding": false,
+      "minimumLandingFuel": 0,
+      "maxDecisionMistakes": null,
+      "minimumSolarEfficiency": 0,
+      "requireFreshMeal": false,
+      "requireInverterReplacement": false,
+      "requireLongSurvey": false
+    },
+    "id": "normal",
+    "balanceNotice": "All difficulty settings are invented game balance values, not NASA measurements. Difficulty has not been validated with human playtests."
+  },
+  "hard": {
+    "label": "Hard",
+    "summary": "Narrower beacons, stronger winds, fewer supplies and tighter drilling routes.",
+    "flight": {
+      "gateRadiusMultiplier": 0.8,
+      "gustMultiplier": 1.6,
+      "recoveryDelay": 11,
+      "gateRecoveryDelay": 25
+    },
+    "entrySupplies": {
+      "power": 56,
+      "oxygen": 86,
+      "water": 66,
+      "food": 56,
+      "fuel": 60,
+      "crewHealth": 94,
+      "scienceScore": 0,
+      "battery": 82,
+      "spareParts": 7
+    },
+    "ice": {
+      "pocketCount": 6,
+      "rockCount": 5,
+      "pocketScale": 0.84,
+      "depthBias": 25
+    },
+    "perfection": {
+      "requireUnassistedLanding": true,
+      "minimumLandingFuel": 30,
+      "maxDecisionMistakes": 1,
+      "minimumSolarEfficiency": 80,
+      "requireFreshMeal": false,
+      "requireInverterReplacement": true,
+      "requireLongSurvey": true
+    },
+    "id": "hard",
+    "balanceNotice": "All difficulty settings are invented game balance values, not NASA measurements. Difficulty has not been validated with human playtests."
+  },
+  "extreme": {
+    "label": "Extreme",
+    "summary": "Tight beacons, strong winds, lean supplies and demanding drilling routes. Rescue remains available.",
+    "flight": {
+      "gateRadiusMultiplier": 0.62,
+      "gustMultiplier": 2.4,
+      "recoveryDelay": 15,
+      "gateRecoveryDelay": 32
+    },
+    "entrySupplies": {
+      "power": 42,
+      "oxygen": 78,
+      "water": 64,
+      "food": 48,
+      "fuel": 55,
+      "crewHealth": 94,
+      "scienceScore": 0,
+      "battery": 72,
+      "spareParts": 7
+    },
+    "ice": {
+      "pocketCount": 6,
+      "rockCount": 7,
+      "pocketScale": 0.7,
+      "depthBias": 45
+    },
+    "perfection": {
+      "requireUnassistedLanding": true,
+      "minimumLandingFuel": 45,
+      "maxDecisionMistakes": 0,
+      "minimumSolarEfficiency": 100,
+      "requireFreshMeal": true,
+      "requireInverterReplacement": true,
+      "requireLongSurvey": true
+    },
+    "id": "extreme",
+    "balanceNotice": "All difficulty settings are invented game balance values, not NASA measurements. Difficulty has not been validated with human playtests."
+  }
+}

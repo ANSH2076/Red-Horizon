@@ -1,0 +1,26 @@
+[
+  {
+    "upstream_commit": "de1dd99b375c82112f0de2333769531606813df2",
+    "source": "game/Stage5Leak/scripts/scr_stage5/scr_stage5.gml",
+    "local": "game/RedHorizon/scripts/scr_stage5/scr_stage5.gml",
+    "sha256": "2cc76c3711adcb0b023bab463054aa4a3087944d70549aacfd7642a578860c50",
+    "status": "Exact imported model; parent bridge owns controls and integration."
+  },
+  {
+    "upstream_commit": "980bd346098703a6e5a1b5f81a7e277a9ad678de",
+    "source": "native/mars-ice/ice_model.gml",
+    "local": "game/RedHorizon/scripts/scr_ice_model/scr_ice_model.gml",
+    "sha256": "b1d04dcaf186164afe714ed74382b20026ee346767e737a0313ee896035066db",
+    "status": "Exact imported model; parent bridge owns controls and integration."
+  },
+  {
+    "upstream_commit": "408bff2caa960a30a1db7deca8e67807a2988825",
+    "source": "native/mars-ice/pocket_driller.gml",
+    "local": "game/RedHorizon/scripts/scr_pocket_driller/scr_pocket_driller.gml",
+    "sha256": "79b0d95ac575ffffbf3c2889936165f1931b4025237139b9b30031e52e67db34",
+    "status": "Upstream408bff2 with root-owned numerical conservation correction; parent bridge owns integration.",
+    "upstream_sha256": "5b1adbb7eba0a86ce5e9a851f42b0b228ffc9a801956373726b1a609be4ecc11",
+    "local_sha256": "79b0d95ac575ffffbf3c2889936165f1931b4025237139b9b30031e52e67db34",
+    "local_patch": "Remove per-frame quantization from pocket_clean; see docs/design/ice-conservation-v3.md"
+  }
+]

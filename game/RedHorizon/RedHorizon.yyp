@@ -1,0 +1,558 @@
+{
+  "$GMProject": "",
+  "%Name": "RedHorizon",
+  "AudioGroups": [
+    {
+      "$GMAudioGroup": "",
+      "%Name": "audiogroup_default",
+      "name": "audiogroup_default",
+      "resourceType": "GMAudioGroup",
+      "resourceVersion": "2.0",
+      "targets": -1
+    }
+  ],
+  "configs": {
+    "children": [],
+    "name": "Default"
+  },
+  "defaultScriptType": 0,
+  "Folders": [],
+  "IncludedFiles": [
+    {
+      "$GMIncludedFile": "",
+      "%Name": "CITATIONS.md",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "CITATIONS.md",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "DejaVu-font-license.txt",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "DejaVu-font-license.txt",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "DejaVuSans.ttf",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "DejaVuSans.ttf",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "Nunito-OFL.txt",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "Nunito-OFL.txt",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "Nunito.ttf",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "Nunito.ttf",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "asset_sources.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "asset_sources.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "creator-credits.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "creator-credits.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "crew-endings.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "crew-endings.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "deep-adapter-sources.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "deep-adapter-sources.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "deep-story.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "deep-story.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "difficulty.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "difficulty.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "expedition-source.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "expedition-source.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "homecoming-science.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "homecoming-science.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "member-model-sources.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "member-model-sources.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "nasa-earth-apollo17.jpg",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "nasa-earth-apollo17.jpg",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "nasa-insight-dust.jpg",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "nasa-insight-dust.jpg",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "nasa-perseverance-landing.jpg",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "nasa-perseverance-landing.jpg",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "nasa-perseverance-sample.jpg",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "nasa-perseverance-sample.jpg",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "nasa-phoenix-ice.jpg",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "nasa-phoenix-ice.jpg",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "nasa-photo-provenance.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "nasa-photo-provenance.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "nunito-font-provenance.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "nunito-font-provenance.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "osdr-study.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "osdr-study.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "radiation-science.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "radiation-science.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "return.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "return.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "science-catalog-v3.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "science-catalog-v3.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "science-sources.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "science-sources.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "stage04.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "stage04.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "stage06.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "stage06.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "stage08.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "stage08.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "stage5-blanket.jpg",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "stage5-blanket.jpg",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "stage5-challenge-science.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "stage5-challenge-science.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "stage5-oxygen.jpg",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "stage5-oxygen.jpg",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "stage5-photo-credits.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "stage5-photo-credits.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "stage5-soyuz.jpg",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "stage5-soyuz.jpg",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    }
+  ],
+  "isEcma": false,
+  "LibraryEmitters": [],
+  "MetaData": {
+    "IDEVersion": "2023.200.0.299"
+  },
+  "name": "RedHorizon",
+  "resources": [
+    {
+      "id": {
+        "name": "Room1",
+        "path": "rooms/Room1/Room1.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_red_horizon",
+        "path": "objects/obj_red_horizon/obj_red_horizon.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_red_horizon",
+        "path": "scripts/scr_red_horizon/scr_red_horizon.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_red_horizon_draw",
+        "path": "scripts/scr_red_horizon_draw/scr_red_horizon_draw.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_red_horizon_tests",
+        "path": "scripts/scr_red_horizon_tests/scr_red_horizon_tests.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_stage5",
+        "path": "scripts/scr_stage5/scr_stage5.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_stage5_draw",
+        "path": "scripts/scr_stage5_draw/scr_stage5_draw.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_stage5_tests",
+        "path": "scripts/scr_stage5_tests/scr_stage5_tests.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_stage5_bridge",
+        "path": "scripts/scr_stage5_bridge/scr_stage5_bridge.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_campaign",
+        "path": "scripts/scr_campaign/scr_campaign.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_campaign_draw",
+        "path": "scripts/scr_campaign_draw/scr_campaign_draw.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_campaign_tests",
+        "path": "scripts/scr_campaign_tests/scr_campaign_tests.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_ice_model",
+        "path": "scripts/scr_ice_model/scr_ice_model.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_explore_model",
+        "path": "scripts/scr_explore_model/scr_explore_model.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_return_model",
+        "path": "scripts/scr_return_model/scr_return_model.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_pocket_driller",
+        "path": "scripts/scr_pocket_driller/scr_pocket_driller.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_deep_tests",
+        "path": "scripts/scr_deep_tests/scr_deep_tests.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_opening",
+        "path": "scripts/scr_opening/scr_opening.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_deep_story",
+        "path": "scripts/scr_deep_story/scr_deep_story.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_radiation",
+        "path": "scripts/scr_radiation/scr_radiation.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_controls",
+        "path": "scripts/scr_controls/scr_controls.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_routes",
+        "path": "scripts/scr_routes/scr_routes.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_stations",
+        "path": "scripts/scr_stations/scr_stations.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_hands_tests",
+        "path": "scripts/scr_hands_tests/scr_hands_tests.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_solar_hands",
+        "path": "scripts/scr_solar_hands/scr_solar_hands.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_survey",
+        "path": "scripts/scr_survey/scr_survey.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_homecoming",
+        "path": "scripts/scr_homecoming/scr_homecoming.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_home_tests",
+        "path": "scripts/scr_home_tests/scr_home_tests.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_photo_moments",
+        "path": "scripts/scr_photo_moments/scr_photo_moments.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_leak_demo",
+        "path": "scripts/scr_leak_demo/scr_leak_demo.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_leak_demo_draw",
+        "path": "scripts/scr_leak_demo_draw/scr_leak_demo_draw.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_leak_challenge_tests",
+        "path": "scripts/scr_leak_challenge_tests/scr_leak_challenge_tests.yy"
+      }
+    }
+  ],
+  "resourceType": "GMProject",
+  "resourceVersion": "2.0",
+  "RoomOrderNodes": [
+    {
+      "roomId": {
+        "name": "Room1",
+        "path": "rooms/Room1/Room1.yy"
+      }
+    }
+  ],
+  "templateType": null,
+  "TextureGroups": [
+    {
+      "$GMTextureGroup": "",
+      "%Name": "Default",
+      "autocrop": true,
+      "border": 2,
+      "compressFormat": "bz2",
+      "customOptions": "",
+      "directory": "",
+      "groupParent": null,
+      "isScaled": true,
+      "loadType": "default",
+      "mipsToGenerate": 0,
+      "name": "Default",
+      "resourceType": "GMTextureGroup",
+      "resourceVersion": "2.0",
+      "targets": -1
+    }
+  ]
+}

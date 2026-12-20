@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "fontFamily": "Nunito",
+  "records": [
+    {
+      "id": "nunito-font",
+      "title": "Nunito variable font",
+      "file": "fonts/Nunito.ttf",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/Nunito%5Bwght%5D.ttf",
+      "recordId": "google/fonts / ofl/nunito/Nunito[wght].ttf",
+      "retrievedUtc": "2026-11-15T07:41:20.714149Z",
+      "units": "N/A: typography asset, not a scientific measurement",
+      "interpretation": "Self-hosted readable humanist type for website interface and canvas labels. No runtime font service.",
+      "limitations": "Presentation asset, not NASA data or evidence of a measured accessibility outcome. Upstream bytes are unchanged; Nunito.ttf is only a local filename.",
+      "archived": false,
+      "license": "SIL Open Font License 1.1",
+      "credit": "Copyright 2014 The Nunito Project Authors",
+      "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+      "bytes": 276932
+    },
+    {
+      "id": "nunito-license",
+      "title": "Nunito SIL Open Font License",
+      "file": "fonts/OFL.txt",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/OFL.txt",
+      "recordId": "google/fonts / ofl/nunito/OFL.txt / SIL Open Font License 1.1",
+      "retrievedUtc": "2026-11-15T07:41:50.780743Z",
+      "units": "N/A: typography asset, not a scientific measurement",
+      "interpretation": "Self-hosted readable humanist type for website interface and canvas labels. No runtime font service.",
+      "limitations": "Presentation asset, not NASA data or evidence of a measured accessibility outcome. Upstream bytes are unchanged; Nunito.ttf is only a local filename.",
+      "archived": false,
+      "license": "SIL Open Font License 1.1",
+      "credit": "Copyright 2014 The Nunito Project Authors",
+      "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+      "bytes": 4385
+    },
+    {
+      "id": "nunito-upstream-metadata",
+      "title": "Official Google Fonts Nunito family metadata",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/METADATA.pb",
+      "recordId": "google/fonts / ofl/nunito/METADATA.pb",
+      "retrievedUtc": "2026-11-15T07:41:50.780777Z",
+      "units": "N/A: font metadata, not scientific data",
+      "interpretation": "Confirms Nunito family, OFL license and the variable weight axis for the selected font.",
+      "limitations": "Typography provenance only; does not claim tested reading gains.",
+      "archived": false
+    }
+  ]
+}

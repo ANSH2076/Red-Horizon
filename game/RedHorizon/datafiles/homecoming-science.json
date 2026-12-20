@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "label": "TRAINING LAB",
+  "simulationLimitations": "All mission-specific lab results and images are synthetic qualitative training outputs, not actual measurements, actual Earth-returned Mars samples, or proof of life. Earlier ice was processed into ship supplies and is not a returned research sample. The days-later story beat is fictional pacing, not a real laboratory turnaround. Collection and integrity flags change what can honestly be discussed; they do not measure chemistry.",
+  "records": [
+    {
+      "id": "nasa-perseverance-highlights",
+      "title": "Perseverance Science Highlights",
+      "sourceUrl": "https://science.nasa.gov/mission/mars-2020-perseverance/science-highlights/",
+      "recordId": "NASA Science / Mars 2020 Perseverance / Science Highlights / volcanic rocks and water history",
+      "retrievedUtc": "2026-11-15T08:17:34.926882Z",
+      "units": "N/A: qualitative geological context; no source measurements imported",
+      "fact": "NASA's rover found volcanic rocks and evidence of water-related change in Jezero Crater.",
+      "interpretation": "Grain textures and survey context inspire a fictional microscope comparison after a collected dust sample returns in the story.",
+      "limitations": "These are rover observations on Mars. The game does not recreate a returned NASA sample, establish the fictional dust's real mineral composition, or demonstrate life. Potential future Earth analysis is distinct from in-situ observations.",
+      "archived": false
+    },
+    {
+      "id": "nasa-bunsen-peak-carbonates",
+      "title": "Rock Sampled by NASA's Perseverance Embodies Why Rover Came to Mars",
+      "sourceUrl": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/rock-sampled-by-nasas-perseverance-embodies-why-rover-came-to-mars/",
+      "recordId": "NASA/JPL 2024-036 / Bunsen Peak / Comet Geyser sample / story corrected 2024-04-29",
+      "retrievedUtc": "2026-11-15T08:17:34.926882Z",
+      "units": "N/A: qualitative mineral and water-history context; numerical composition and dimensions are not imported",
+      "fact": "Carbonate minerals in NASA's Bunsen Peak rover observations offer clues about past water.",
+      "interpretation": "A synthetic mineral-pattern task asks what water-related clues could suggest, while keeping the actual NASA rover observation separate.",
+      "limitations": "The 2024 report describes analyses on Mars, not analysis of Earth-returned Mars material. The source notes alternative formation possibilities; water-related minerals and possible biosignatures are not proof of life. The game's dust is not Bunsen Peak or a measured carbonate sample.",
+      "archived": true
+    },
+    {
+      "id": "nasa-curation-npr7100-5",
+      "title": "NASA Curation of Astromaterials, Chapter 1",
+      "sourceUrl": "https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PR_7100_0005_&page_name=Chapter1",
+      "recordId": "NPR 7100.5 / Chapter 1 / sections 1.1 and 1.2 / effective 2023-08-16",
+      "retrievedUtc": "2026-11-15T08:17:34.926882Z",
+      "units": "N/A: qualitative curation and provenance principles",
+      "fact": "NASA preserves specimen records, photographs and contamination knowledge alongside its curated samples.",
+      "interpretation": "Original seal, cleanup and later containment flags determine the limits written into the fictional training record. Survey notes contribute context rather than invented chemistry.",
+      "limitations": "This is NASA curation guidance inspiring a learning task, not a claim that a game seal, cleanup action or late containment certifies purity, recreates a missing original seal, or validates real sample-return safety. No real laboratory turnaround time is supplied.",
+      "archived": false
+    }
+  ],
+  "findings": [
+    {
+      "id": "lab-grains",
+      "title": "Grains tell a story",
+      "visual": "grains",
+      "sourceRefs": [
+        "nasa-perseverance-highlights",
+        "nasa-curation-npr7100-5"
+      ],
+      "results": {
+        "protected": "Simulation: grain textures differ within the protected dust model.",
+        "late-contained": "Simulation: late-contained dust permits a cautious texture comparison, with exposure noted.",
+        "contamination-uncertain": "Simulation: grain shapes are visible, but their origins remain uncertain.",
+        "unsealed": "Simulation: visible grains have uncertain origins because the sample was not sealed.",
+        "no-sample": "No sample: use reference grains; no mission texture finding is available."
+      },
+      "context": "NASA studies rock textures and location records to understand landscapes. Our microscope shows a fictional dust model."
+    },
+    {
+      "id": "lab-minerals",
+      "title": "Clues about water",
+      "visual": "minerals",
+      "sourceRefs": [
+        "nasa-bunsen-peak-carbonates"
+      ],
+      "results": {
+        "protected": "Simulation: model mineral clues suggest past water, without showing that life existed.",
+        "late-contained": "No water-history conclusion: the original seal was missing from this training sample.",
+        "contamination-uncertain": "No water-history conclusion: possible contamination limits this training comparison.",
+        "unsealed": "No water-history conclusion: unsealed training material needs a clearer history.",
+        "no-sample": "No collected sample: no mission mineral finding is available."
+      },
+      "context": "NASA observed water-related carbonates at Bunsen Peak. Our model is not a chemical measurement or proof of life."
+    },
+    {
+      "id": "lab-integrity",
+      "title": "A record we can trust",
+      "visual": "record",
+      "sourceRefs": [
+        "nasa-curation-npr7100-5"
+      ],
+      "results": {
+        "protected": "Simulation: the original seal, cleanup and survey record support a careful comparison.",
+        "late-contained": "Simulation: late containment was recorded; the missing original seal remains a limitation.",
+        "contamination-uncertain": "Simulation: cleanup was not recorded, so possible contamination stays in the report.",
+        "unsealed": "Simulation: no original seal or later containment was recorded.",
+        "no-sample": "No sample: record the gap rather than invent a discovery."
+      }
+    }
+  ],
+  "integrityContexts": {
+    "protected": "Your seal and cleanup history support this training record; they do not certify real-world sample purity.",
+    "late-contained": "Late containment protects transport but cannot recreate the original seal or erase earlier exposure.",
+    "contamination-uncertain": "Cleanup was not recorded. Possible Earth contamination stays a limitation of the fictional mission material.",
+    "unsealed": "The original seal and later containment were not recorded. Treat this training material as uncertain.",
+    "no-sample": "No returned dust sample is logged. The lab uses reference comparisons and records checks only."
+  },
+  "routeContexts": {
+    "collected": {
+      "long": "Your longer survey adds more landmark context.",
+      "short": "Your shorter survey adds a smaller set of location notes."
+    },
+    "missing": {
+      "long": "The longer-route plan is logged; no collected sample can be linked to it.",
+      "short": "No sample location can be tied to collected dust."
+    }
+  }
+}

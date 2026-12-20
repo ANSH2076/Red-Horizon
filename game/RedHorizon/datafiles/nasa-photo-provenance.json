@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "interpretation": "Five existing NASA-published photos copied unchanged for native photo parity. The fictional crew mission is not a NASA mission.",
+  "records": [
+    {
+      "file": "nasa-perseverance-landing.jpg",
+      "record_id": "PIA24428",
+      "title": "High-Resolution Still Image of Perseverance’s Landing",
+      "source_url": "https://science.nasa.gov/resource/high-resolution-still-image-of-perseverances-landing/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/p/i/a/2/PIA24428_Perseverance_Landing-on_mars-800.jpg",
+      "acquired_date": "2021-02-18",
+      "published_date": "2021-02-19",
+      "credit": "NASA/JPL-Caltech",
+      "interpretation": "A real rover sky-crane landing photograph, not a photograph of the fictional crew lander.",
+      "dimensions_pixels": [
+        800,
+        560
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 139234,
+      "sha256": "192c8d954b51ea35aa1d4fc0851698e1047c19724317656c01574c31ee1512a0",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "original_file": "nasa-media/perseverance-landing.jpg",
+      "nativeUse": "Contained fullscreen native photo moment; unchanged image bytes, one short sourced fact.",
+      "sourceUrl": "https://science.nasa.gov/resource/high-resolution-still-image-of-perseverances-landing/",
+      "recordId": "PIA24428",
+      "retrievedUtc": "2026-11-14",
+      "limitations": "A real rover sky-crane landing photograph, not a photograph of the fictional crew lander."
+    },
+    {
+      "file": "nasa-perseverance-sample.jpg",
+      "record_id": "PIA24836",
+      "title": "Perseverance’s Selfie at Rochette",
+      "source_url": "https://science.nasa.gov/photojournal/perseverances-selfie-at-rochette/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24836/PIA24836.jpg",
+      "acquired_date": "2021-09-10",
+      "published_date": "2021-09-20",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "interpretation": "Real WATSON mosaic near rock-sampling holes; each selfie version joins57images. The game’s sample and contamination puzzles are fictional.",
+      "dimensions_pixels": [
+        3840,
+        2160
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 1037998,
+      "sha256": "4733d7e255eb3305316044614bcf9528b893fcb55377a87ee7a79f9605b4b20d",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "original_file": "nasa-media/perseverance-sample.jpg",
+      "nativeUse": "Contained fullscreen native photo moment; unchanged image bytes, one short sourced fact.",
+      "sourceUrl": "https://science.nasa.gov/photojournal/perseverances-selfie-at-rochette/",
+      "recordId": "PIA24836",
+      "retrievedUtc": "2026-11-14",
+      "limitations": "Real WATSON mosaic near rock-sampling holes; each selfie version joins57images. The game’s sample and contamination puzzles are fictional."
+    },
+    {
+      "file": "nasa-insight-dust.jpg",
+      "record_id": "PIA25287",
+      "title": "InSight’s Final Selfie",
+      "source_url": "https://science.nasa.gov/photojournal/insights-final-selfie/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/mars/resources/detail_files/2/6/26761_26761_PIA25287-clean-web.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "acquired_date": "2022-04-24",
+      "published_date": "2022-05-23",
+      "credit": "NASA/JPL-Caltech",
+      "interpretation": "Real archived dust-covered solar panels. The image is a stitched mosaic with unfilled black edges. It does not show the game’s current weather or an astronaut cleaning procedure.",
+      "dimensions_pixels": [
+        1200,
+        675
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 119854,
+      "sha256": "89f33b2472e2bddafe1f063da03cc5cbe5e30af4a6c843a7a63dea2b95352728",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "original_file": "nasa-media/insight-dust.jpg",
+      "nativeUse": "Contained fullscreen native photo moment; unchanged image bytes, one short sourced fact.",
+      "sourceUrl": "https://science.nasa.gov/photojournal/insights-final-selfie/",
+      "recordId": "PIA25287",
+      "retrievedUtc": "2026-11-14",
+      "limitations": "Real archived dust-covered solar panels. The image is a stitched mosaic with unfilled black edges. It does not show the game’s current weather or an astronaut cleaning procedure."
+    },
+    {
+      "file": "nasa-phoenix-ice.jpg",
+      "record_id": "PIA10906",
+      "title": "Disappearing Ice",
+      "source_url": "https://science.nasa.gov/photojournal/disappearing-ice/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia10/pia10906/PIA10906.jpg",
+      "acquired_dates": [
+        "2008-06-15",
+        "2008-06-18"
+      ],
+      "published_date": "2008-06-20",
+      "credit": "NASA/JPL-Caltech/University of Arizona/Texas A&M University",
+      "interpretation": "Archived Phoenix trench image. Source describes Sol20/Sol24 ice sublimation over four days; the JPEG is retained unchanged and is not a new drill-site map or proof of drinkable untreated water.",
+      "dimensions_pixels": [
+        512,
+        1024
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 74842,
+      "sha256": "a1d8dae2720d70f1858196adde1972f593f508c99cc76718ea1564bde193ef5d",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "original_file": "nasa-media/phoenix-ice.jpg",
+      "nativeUse": "Contained fullscreen native photo moment; unchanged image bytes, one short sourced fact.",
+      "sourceUrl": "https://science.nasa.gov/photojournal/disappearing-ice/",
+      "recordId": "PIA10906",
+      "retrievedUtc": "2026-11-14",
+      "limitations": "Archived Phoenix trench image. Source describes Sol20/Sol24 ice sublimation over four days; the JPEG is retained unchanged and is not a new drill-site map or proof of drinkable untreated water."
+    },
+    {
+      "file": "nasa-earth-apollo17.jpg",
+      "record_id": "AS17-148-22727 / NASA SVS30613",
+      "title": "The Blue Marble From Apollo17",
+      "source_url": "https://svs.gsfc.nasa.gov/30613/",
+      "image_url": "https://svs.gsfc.nasa.gov/vis/a030000/a030600/a030613/blue_marble_apollo_17_19721207_print.jpg",
+      "acquired_date": "1972-12-07",
+      "published_date": "2015-07-20",
+      "credit": "NASA / Earth Science and Remote Sensing Unit, Johnson Space Center",
+      "interpretation": "A real Apollo17 photograph prepared by NASA for its hyperwall. It is not a live view from Mars or a prediction of Earth’s appearance at the game’s ending.",
+      "dimensions_pixels": [
+        1024,
+        1024
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 265324,
+      "sha256": "13419b34c17722be52b4a71a7f0beb3ecc8673183c8a2cee8572d5cd9bbe3f93",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "original_file": "nasa-media/earth-apollo17.jpg",
+      "nativeUse": "Contained fullscreen native photo moment; unchanged image bytes, one short sourced fact.",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/30613/",
+      "recordId": "AS17-148-22727 / NASA SVS30613",
+      "retrievedUtc": "2026-11-14",
+      "limitations": "A real Apollo17 photograph prepared by NASA for its hyperwall. It is not a live view from Mars or a prediction of Earth’s appearance at the game’s ending."
+    }
+  ]
+}

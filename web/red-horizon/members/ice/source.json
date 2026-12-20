@@ -1,0 +1,30 @@
+{
+  "member": "Aaditya",
+  "commit": "408bff2caa960a30a1db7deca8e67807a2988825",
+  "files": [
+    {
+      "source": "web/mars-ice/ice.js",
+      "local": "web/red-horizon/members/ice/ice.js",
+      "sha256": "9e3b70b4e0f336390130a3df0e64ec717cf082b782e073ac788710a14d510798"
+    },
+    {
+      "source": "web/mars-ice/ice-draw.js",
+      "local": "web/red-horizon/members/ice/ice-draw.js",
+      "sha256": "f306d286c0d7a254a2bb41b3c378a8098f199467fd4b21011e565af2aad388f8"
+    },
+    {
+      "source": "web/mars-ice/pocket-driller.js",
+      "local": "web/red-horizon/members/ice/pocket-driller.js",
+      "sha256": "f1104e9768719d8c830dd7fce4246280c4b5ebcc20f66b0940837739972ac89d",
+      "upstream_sha256": "192b1e78770a308af71e268a1d805f942a2eda4ca38e914a66afbbb28c667034",
+      "integration_patch": "Remove lossy inventory quantization; conserve finite ice at 60 Hz. Goal, costs and EPS unchanged."
+    },
+    {
+      "source": "web/mars-ice/pocket-driller-draw.js",
+      "local": "web/red-horizon/members/ice/pocket-driller-draw.js",
+      "sha256": "26c4f05c2f41efa80fdc221adc76896d3355018d1f847cddce7cc717c3a437a2"
+    }
+  ],
+  "entryInterpretation": "Empty return-ship supply containers; existing cabin air/water are retained separately. Workshop power costs and backup-solar gains change shared base power.",
+  "integration_patch_record": "docs/design/ice-conservation-v3.md"
+}

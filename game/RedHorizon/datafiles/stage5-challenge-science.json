@@ -1,0 +1,177 @@
+{
+  "retrieved_utc": "2026-11-14",
+  "artifact_type": "separately-maintained-browser-port",
+  "official_gamemaker_export": false,
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+      "record_id": "environmental-control-and-life-support-systems-eclss",
+      "record_type": "NASA qualitative reference page; no numerical dataset imported",
+      "page_updated": "2025-04-04",
+      "retrieved_utc": "2026-11-14",
+      "units": "not applicable: qualitative source",
+      "interpretation": "Pressure, oxygen generation, and air cleaning are distinct jobs. Water electrolysis inspires oxygen production with water and power costs. CO2 removal is not simulated."
+    },
+    {
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+      "record_id": "basics-of-space-flight/chapter11-4",
+      "record_type": "NASA qualitative thermal-control reference",
+      "retrieved_utc": "2026-11-14",
+      "units": "not applicable: qualitative source",
+      "interpretation": "Insulation limits heat transfer; heaters require energy. These concepts inspire a fictional insulation repair and battery-powered heating station."
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/04/nasa-fy-2020-congressional-justification.pdf",
+      "record_id": "NASA FY2020 Congressional Justification / LSO-9 / Soyuz MS-09 air leak",
+      "record_type": "archived NASA report; historical event 2018-08-30",
+      "retrieved_utc": "2026-11-14",
+      "units": "hole diameter: mm; other material descriptions qualitative",
+      "historical_hole_diameter_mm": 2,
+      "interpretation": "Kapton tape temporarily slowed a hull pinhole leak, then epoxy sealant stabilized pressure. The game combines these named materials into one fictional repair kit. No permanent glass repair or actual curing duration is claimed."
+    }
+  ],
+  "game_values": {
+    "units": "invented normalized status 0–100; not concentration, kPa, Celsius, liters, or watt-hours",
+    "pressure": 58,
+    "oxygen": 44,
+    "temperature": 36,
+    "water": 48,
+    "battery": 64,
+    "note": "All normalized resource amounts, rates, repair times, reserve effects, safe floors, batch costs, task controls and failure sequences are invented balance rules. No standby recharge, historical NASA failure or astronaut dose is simulated by the manual challenge."
+  },
+  "art": "Original code-drawn cabin and astronaut, with three local cached archival NASA photographs; no NASA endorsement.",
+  "equipment": {
+    "hull_kit": "Kapton tape + epoxy sealant (combined game kit, not a certified product)",
+    "oxygen": "Oxygen Generation Assembly (OGA), an electrolysis-inspired game device",
+    "thermal_wrap": "Multi-layer insulation (MLI)-inspired wrap, fictional placement on game equipment",
+    "heater": "Electric resistance heater, simplified shared power circuit"
+  },
+  "discoveries": {
+    "seal": {
+      "title": "Leak detective!",
+      "fact": "A 2 mm hole leaked spacecraft air. Crew used Kapton tape temporarily, then epoxy sealant to stabilize pressure.",
+      "details": "NASA records this repair on Soyuz MS-09 in August 2018. Our kit combines those named materials for a fictional hull repair. Tape is not a proven permanent fix for shattered glass; real sealant curing is not our quick game timer.",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2023/04/nasa-fy-2020-congressional-justification.pdf",
+      "recordId": "NASA FY2020 Congressional Justification / LSO-9 / Soyuz MS-09, 2018-08-30",
+      "retrievedUtc": "2026-11-14",
+      "units": "historical hole diameter: millimeters (mm); other information qualitative",
+      "interpretation": "NASA records this repair on Soyuz MS-09 in August 2018. Our kit combines those named materials for a fictional hull repair. Tape is not a proven permanent fix for shattered glass; real sealant curing is not our quick game timer."
+    },
+    "pressure": {
+      "title": "Air is a team!",
+      "fact": "Cabin pressure and oxygen are different checks. NASA life-support systems manage both.",
+      "details": "Adding oxygen is not the same as fixing a leak or removing carbon dioxide. Our mixed-gas reserve is simplified fictional equipment; the game keeps pressure and oxygen separate.",
+      "sourceUrl": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+      "recordId": "environmental-control-and-life-support-systems-eclss / Overview",
+      "retrievedUtc": "2026-11-14",
+      "units": "not applicable: qualitative reference",
+      "interpretation": "Adding oxygen is not the same as fixing a leak or removing carbon dioxide. Our mixed-gas reserve is simplified fictional equipment; the game keeps pressure and oxygen separate."
+    },
+    "oxygen": {
+      "title": "Water → breath!",
+      "fact": "Space stations split water with electricity: oxygen goes to the cabin, hydrogen takes a separate path.",
+      "details": "NASA’s OGA electrolyzes water in a cell stack. Oxygen enters cabin air; hydrogen is vented or used in carbon dioxide reduction. Your splitter and moving meter are a game puzzle, not real hardware controls.",
+      "sourceUrl": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+      "recordId": "environmental-control-and-life-support-systems-eclss / Oxygen Generation System",
+      "retrievedUtc": "2026-11-15",
+      "units": "not applicable: qualitative reference",
+      "interpretation": "NASA’s OGA electrolyzes water in a cell stack. Oxygen enters cabin air; hydrogen is vented or used in carbon dioxide reduction. Your splitter and moving meter are a game puzzle, not real hardware controls."
+    },
+    "insulation": {
+      "title": "Space blanket hero!",
+      "fact": "Multi-layer insulation, or MLI, helps spacecraft retain heat and reflect sunlight.",
+      "details": "NASA describes reflective spacecraft blankets, including those on Cassini. Your equipment wrap borrows that idea; it is a fictional repair, not a flight-qualified heater design.",
+      "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+      "recordId": "basics-of-space-flight/chapter11-4 / Temperature Control Subsystems / MLI",
+      "retrievedUtc": "2026-11-14",
+      "units": "not applicable: qualitative reference",
+      "interpretation": "NASA describes reflective spacecraft blankets, including those on Cassini. Your equipment wrap borrows that idea; it is a fictional repair, not a flight-qualified heater design."
+    },
+    "heat": {
+      "title": "Heat keeper!",
+      "fact": "Sensors and thermostats help electric heaters keep spacecraft equipment from getting too cold.",
+      "details": "NASA spacecraft use resistive electric heaters and temperature sensors. MLI helps retain heat. Your BOOST/LOW dial and green target band are invented controls, not a real cabin temperature or NASA procedure.",
+      "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+      "recordId": "basics-of-space-flight/chapter11-4 / Temperature Control Subsystems / electric heaters",
+      "retrievedUtc": "2026-11-15",
+      "units": "not applicable: qualitative reference",
+      "interpretation": "NASA spacecraft use resistive electric heaters and temperature sensors. MLI helps retain heat. Your BOOST/LOW dial and green target band are invented controls, not a real cabin temperature or NASA procedure."
+    }
+  },
+  "reading_design": "One short earned fact after each successful task; optional sourced details pause the mission. Simple text for younger readers with deeper explanations for older children; requested range roughly 7–15.",
+  "demo_note": {
+    "created_utc": "2026-11-15",
+    "scope": "Task-owned adaptation of the approved Ansh manual Stage5 challenge in the combined campaign.",
+    "new_game_rules": "All meter bands, normalized points, batch sizes, water/battery costs, timing, heater rates, trips and checkpoints are invented game balance. They are not NASA procedures, real cabin temperatures or gas concentrations.",
+    "facts": "Oxygen Generation System and thermal-control records re-read from official NASA pages on 2026-11-15; qualitative process context only. Earlier seal repair facts retain their original retrieval date."
+  },
+  "hands_on_sources": [
+    {
+      "url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+      "record_id": "environmental-control-and-life-support-systems-eclss / Oxygen Generation System",
+      "retrieved_utc": "2026-11-15",
+      "units": "not applicable: qualitative reference; no numerical physical measurements imported",
+      "interpretation": "Connect water to a cell stack, route oxygen to cabin and hydrogen separately to recycling. Timing meter and resource costs are invented; hydrogen recycling is represented, not simulated."
+    },
+    {
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+      "record_id": "basics-of-space-flight/chapter11-4 / Temperature Control Subsystems",
+      "retrieved_utc": "2026-11-15",
+      "units": "not applicable: qualitative reference; normalized game warmth is not degrees Celsius",
+      "interpretation": "MLI limits heat loss; a temperature sensor, controlled electric heater and thermostat become a simplified manual control game. Heater rate, settings, band and breaker trip are invented."
+    }
+  ],
+  "last_checked_utc": "2026-11-15",
+  "photos": [
+    {
+      "key": "soyuz",
+      "url": "https://images-assets.nasa.gov/image/iss056e055758/iss056e055758~small.jpg",
+      "recordId": "iss056e055758",
+      "sourceUrl": "https://images.nasa.gov/details/iss056e055758",
+      "credit": "NASA archive / Alexander Gerst",
+      "alt": "Soyuz MS-09 docked to the International Space Station above Earth.",
+      "caption": "Soyuz MS-09 at the ISS. This photo shows the spacecraft, not the leak.",
+      "path": "stage5-soyuz.jpg",
+      "retrievedUtc": "2026-11-15",
+      "units": "pixels; archival photograph, not a simulation measurement",
+      "interpretation": "Earned science illustration; caption distinguishes photographed hardware from fictional Mars equipment.",
+      "sha256": "9c36419d3d483e6fe8a53cca99a8960524c675cfc8d711fc51ffca4e063bc4e7"
+    },
+    {
+      "key": "oxygen",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/iss066e155805.jpg?w=640",
+      "recordId": "iss066e155805",
+      "sourceUrl": "https://www.nasa.gov/image-article/esa-european-space-agency-astronaut-matthias-maurer/",
+      "credit": "NASA",
+      "alt": "Astronaut Matthias Maurer beside the oxygen generation assembly on the ISS.",
+      "caption": "Matthias Maurer beside the ISS oxygen generator.",
+      "path": "stage5-oxygen.jpg",
+      "retrievedUtc": "2026-11-15",
+      "units": "pixels; archival photograph, not a simulation measurement",
+      "interpretation": "Earned science illustration; caption distinguishes photographed hardware from fictional Mars equipment.",
+      "sha256": "9aaab67b7726bb36611403ba4a3f017044e7ddb36bd8334102b9c7152ad39dcb"
+    },
+    {
+      "key": "blanket",
+      "url": "https://images-assets.nasa.gov/image/KSC-97PC1024/KSC-97PC1024~small.jpg",
+      "recordId": "KSC-97PC1024",
+      "sourceUrl": "https://images.nasa.gov/details/KSC-97PC1024",
+      "credit": "NASA/KSC",
+      "alt": "A technician installing a reflective thermal blanket on the Huygens probe.",
+      "caption": "A thermal blanket being fitted to Huygens. Heaters add heat; blankets help keep it.",
+      "path": "stage5-blanket.jpg",
+      "retrievedUtc": "2026-11-15",
+      "units": "pixels; archival photograph, not a simulation measurement",
+      "interpretation": "Earned science illustration; caption distinguishes photographed hardware from fictional Mars equipment.",
+      "sha256": "9f88a4ca95a8a54bd87da3da82c15c606bd569945a72e45801b37c45d8e85e50"
+    }
+  ],
+  "media_interpretation": "Photographs illustrate real archived spacecraft hardware, not this fictional Mars habitat. Soyuz photo is not a leak close-up; Huygens photo shows a thermal blanket, not an electric heater.",
+  "audio": "Original procedural interior equipment cues: successful oxygen bubbles, electric-heater hum, warmth-ready chime and breaker cue. Not recordings from NASA or sounds propagating through vacuum.",
+  "import_source": {
+    "commit": "f90642544a4a6d05fcf17bb2f2dfe32de4da7d6f",
+    "path": "web/stage5-challenge/science-sources.json",
+    "sha256": "5e9ac7727675918a97a3a345b31966be0ca8ff2cfec113a96a9c4eef4d3e7cb5",
+    "adaptation": "Local photo paths; discovery details also recorded as gameplay interpretation; combined-campaign scope, art and balance labels clarified. No external source re-fetch during integration."
+  }
+}

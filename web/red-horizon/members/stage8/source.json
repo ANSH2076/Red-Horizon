@@ -1,0 +1,57 @@
+{
+  "member": "Sudarshan",
+  "commit": "8e375e8e6881053ad3f46b791bfc9d68e3f57eae",
+  "files": [
+    {
+      "source": "src/campaign/explore.js",
+      "local": "web/red-horizon/members/stage8/campaign/explore.js",
+      "sha256": "dfba0526e5b72f44af4f64cfe506523073a5f94ba33a89f1d281dfbb2f4ee80d",
+      "upstream_sha256": "dfba0526e5b72f44af4f64cfe506523073a5f94ba33a89f1d281dfbb2f4ee80d",
+      "local_sha256": "ddc6527c34555d1e427a5a26d47a00f947e72ddf88e4d164f2f064188a26a387",
+      "adaptation_note": "Root-owned direct survey, scan presentation and/or Nunito font family; upstream source and original digest retained."
+    },
+    {
+      "source": "src/campaign/explore-draw.js",
+      "local": "web/red-horizon/members/stage8/campaign/explore-draw.js",
+      "sha256": "ba46fc43537aefc98e78af2d49e02c5e21173994d67a0fd26ecc6fa179a07a2a",
+      "upstream_sha256": "ba46fc43537aefc98e78af2d49e02c5e21173994d67a0fd26ecc6fa179a07a2a",
+      "local_sha256": "2881bc74caa5ca81f739a985632528b699ef35aacae62514375785cf9c952c65",
+      "adaptation_note": "Root-owned direct survey, scan presentation and/or Nunito font family; upstream source and original digest retained."
+    },
+    {
+      "source": "src/campaign/final.js",
+      "local": "web/red-horizon/members/stage8/campaign/final.js",
+      "sha256": "a78286736622db37d39b64d3016871573fa37f9a51b7a1f40b3c172b273225e1",
+      "upstream_sha256": "a78286736622db37d39b64d3016871573fa37f9a51b7a1f40b3c172b273225e1",
+      "local_sha256": "be6ac74fe245a24dd2692710443cb7a88a4692fbb92f9e6dc997035b834e479e"
+    },
+    {
+      "source": "src/campaign/final-draw.js",
+      "local": "web/red-horizon/members/stage8/campaign/final-draw.js",
+      "sha256": "2aed64f20c6805eb40902308f4b81b34d0abe49c80b530f5876ffa36aeaf5600",
+      "upstream_sha256": "2aed64f20c6805eb40902308f4b81b34d0abe49c80b530f5876ffa36aeaf5600",
+      "local_sha256": "9344ff5797a0d116f71742b46051a5a27aee9e9d77a4f5302a61d9dbe460ace2",
+      "adaptation_note": "Root-owned direct survey, scan presentation and/or Nunito font family; upstream source and original digest retained."
+    },
+    {
+      "source": "src/data/stage08.json",
+      "local": "web/red-horizon/members/stage8/data/stage08.json",
+      "sha256": "71d18d737f3847865acabf73d30a14530c0c02c13976b7b5b0f15fc4f5a9e833"
+    },
+    {
+      "source": "src/data/return.json",
+      "local": "web/red-horizon/members/stage8/data/return.json",
+      "sha256": "a6156210c5b0c7190d8c0daa59ebd2dfe7141efbfc37cd37974b6caff211f067",
+      "upstream_sha256": "a6156210c5b0c7190d8c0daa59ebd2dfe7141efbfc37cd37974b6caff211f067",
+      "local_sha256": "c67f698d41b3f2331a58bd4bdbd3967768a744c9a40b43562a19baf3906ae02e"
+    }
+  ],
+  "status": "Member source retained with root-owned hands-on survey adaptation in the integrated copy.",
+  "adaptation": {
+    "date": "2026-11-15",
+    "scope": "Direct drone flight and three/five earned landmark scans replace elapsed-time surveying. Existing original16/40 battery budgets, science rewards, sample processing and cleanup remain; original member folders are unchanged.",
+    "units": "World pixels, simulation seconds and fictional battery balance units.",
+    "verification": "web/red-horizon/explore-survey-tests.mjs"
+  },
+  "revision_2026_11_15": "Owner-authorized less repetitive actions and visible state-driven animation; stage6 plug reinsertion; stage8 skippable9-second cruise/progress visuals. Original member paths/digests retained; other workspaces unchanged."
+}

@@ -1,0 +1,171 @@
+{
+  "leo": {
+    "fixed": {
+      "id": "leo",
+      "speaker": "Jack / Engineer",
+      "title": "The welcome lamp",
+      "text": "Jack draws a steady welcome lamp on your patch. You fitted the tested spare. The next crew will see it, too.",
+      "expression": "happy"
+    },
+    "fixed-corrected": {
+      "id": "leo",
+      "speaker": "Jack / Engineer",
+      "title": "The welcome lamp",
+      "text": "Jack draws a steady welcome lamp on your patch. You fitted the tested spare. The next crew will see it, too. You changed the plan when the evidence asked you to.",
+      "expression": "happy"
+    },
+    "bypass": {
+      "id": "leo",
+      "speaker": "Jack / Engineer",
+      "title": "The welcome lamp",
+      "text": "Jack draws the backup circuit on your mission patch. You kept essential equipment working and left an honest repair note.",
+      "expression": "happy"
+    },
+    "bypass-corrected": {
+      "id": "leo",
+      "speaker": "Jack / Engineer",
+      "title": "The welcome lamp",
+      "text": "Jack draws the backup circuit on your mission patch. You kept essential equipment working and left an honest repair note. You changed the plan when the evidence asked you to.",
+      "expression": "happy"
+    },
+    "other": {
+      "id": "leo",
+      "speaker": "Jack / Engineer",
+      "title": "The welcome lamp",
+      "text": "Jack gives you his welcome-lamp sketch. There is always another useful question to ask before the next repair.",
+      "expression": "happy"
+    },
+    "other-corrected": {
+      "id": "leo",
+      "speaker": "Jack / Engineer",
+      "title": "The welcome lamp",
+      "text": "Jack gives you his welcome-lamp sketch. There is always another useful question to ask before the next repair. You changed the plan when the evidence asked you to.",
+      "expression": "happy"
+    }
+  },
+  "nia": {
+    "fresh-full": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe ties the blue string around your patch. You helped her tray become a harvest and a shared meal. She kept your place at the table.",
+      "expression": "happy"
+    },
+    "fresh-full-compared": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe ties the blue string around your patch. You helped her tray become a harvest and a shared meal. She kept your place at the table. Your matched-group notes travel with the growing log.",
+      "expression": "happy"
+    },
+    "fresh-damaged": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe ties a blue string around your mission patch. The harvest was smaller, but the meal you shared still mattered.",
+      "expression": "happy"
+    },
+    "fresh-damaged-compared": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe ties a blue string around your mission patch. The harvest was smaller, but the meal you shared still mattered. Your matched-group notes travel with the growing log.",
+      "expression": "happy"
+    },
+    "packed": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe keeps a meal label in the growing log. Packed food and saved drinking water helped the crew complete its handover.",
+      "expression": "happy"
+    },
+    "packed-compared": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe keeps a meal label in the growing log. Packed food and saved drinking water helped the crew complete its handover. Your matched-group notes travel with the growing log.",
+      "expression": "happy"
+    },
+    "share": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe ties a blue string around your mission patch. You shared the crew's emergency meal. Looking after people counts, even with a small harvest.",
+      "expression": "happy"
+    },
+    "share-compared": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe ties a blue string around your mission patch. You shared the crew's emergency meal. Looking after people counts, even with a small harvest. Your matched-group notes travel with the growing log.",
+      "expression": "happy"
+    },
+    "other": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe adds your name to the growing log. Careful notes will help the next crew tend the tray.",
+      "expression": "happy"
+    },
+    "other-compared": {
+      "id": "nia",
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "text": "Chloe adds your name to the growing log. Careful notes will help the next crew tend the tray. Your matched-group notes travel with the growing log.",
+      "expression": "happy"
+    }
+  },
+  "mira": {
+    "normal": {
+      "id": "mira",
+      "speaker": "Emma / Commander",
+      "title": "Every name on the list",
+      "text": "Emma turns over every seat card. The crew made it to Earth because preparation was a job you shared.",
+      "expression": "happy"
+    },
+    "normal-corrected": {
+      "id": "mira",
+      "speaker": "Emma / Commander",
+      "title": "Every name on the list",
+      "text": "Emma turns over every seat card. The crew made it to Earth because preparation was a job you shared. You changed the plan before starting the engine.",
+      "expression": "happy"
+    },
+    "protected": {
+      "id": "mira",
+      "speaker": "Emma / Commander",
+      "title": "Every name on the list",
+      "text": "Everyone came home. Emma turns over the last seat card. From our ventilated storm room to Earth, nobody lost their place.",
+      "expression": "happy"
+    },
+    "protected-corrected": {
+      "id": "mira",
+      "speaker": "Emma / Commander",
+      "title": "Every name on the list",
+      "text": "Everyone came home. Emma turns over the last seat card. From our ventilated storm room to Earth, nobody lost their place. You changed the plan before starting the engine.",
+      "expression": "happy"
+    }
+  },
+  "ari": {
+    "sealed": {
+      "id": "ari",
+      "speaker": "Noah / Scientist",
+      "title": "A clue we can trust",
+      "text": "Noah sets the sealed sample beside your patch. Our treasure is a question we can trust. Your label carries what you learned and what scientists still need to ask.",
+      "expression": "happy"
+    },
+    "contained": {
+      "id": "ari",
+      "speaker": "Noah / Scientist",
+      "title": "A clue we can trust",
+      "text": "Noah records the extra containment work beside the sample. You brought its history home honestly, including the repair it needed.",
+      "expression": "happy"
+    },
+    "notes": {
+      "id": "ari",
+      "speaker": "Noah / Scientist",
+      "title": "A clue we can trust",
+      "text": "Noah saves your mission notes. An honest record also says which samples and questions still need more work.",
+      "expression": "happy"
+    }
+  }
+}

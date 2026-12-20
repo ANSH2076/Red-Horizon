@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "retrievedUtc": "2026-11-15",
+  "scope": "Primary-source evidence for a qualitative, fictional Mars particle-alert chapter. This file does not calculate astronaut radiation dose or supply operational or medical limits.",
+  "archiveMeaning": "archived=true identifies a dated curated reference snapshot in this game. It does not claim that the source website has been retired or that its host labels it archived.",
+  "retrieval": {
+    "method": "Public web search and page/PDF retrieval. Firecrawl requests failed before execution because connected credits were exhausted; no Firecrawl search result was used.",
+    "datePrecision": "UTC calendar date; no unrecorded per-page second is implied.",
+    "measurementPolicy": "Two historical Mars-surface measurements are optional reading only. They are not inputs to the playable monitor, a crew-health meter, a shelter multiplier, or a forecast."
+  },
+  "contract": {
+    "label": "SIMULATED PARTICLE ALERT",
+    "labelAlternative": "TRAINING ALERT on the scene/monitor, with optional journal text explicitly identifying the particle conditions as fictional/simulated; natural crew dialogue need not repeat that qualifier.",
+    "statusUnits": "qualitative fictional game status; no Gy, rad, Sv, rem, particle flux or medical threshold",
+    "sequence": [
+      "Assess the fictional local instrument warning.",
+      "Identify the outpost's preplanned protected storm room.",
+      "Bring every crew member into that room.",
+      "Keep internal cabin air circulation and carbon-dioxide removal available.",
+      "After these requirements, advance an explicitly story-compressed interval and inspect the monitor again."
+    ],
+    "completionCopy": "The simulated particle alert has ended. Background space radiation remains.",
+    "recovery": "A wrong room, an unassessed warning or disabled circulation explains the missing condition and allows correction. Reading, pause, tab blur and retries must not cause injury, silently advance the event or duplicate rewards.",
+    "prohibitedInferences": [
+      "DONKI flare class, event count or a date produces local crew dose.",
+      "A Mars dust storm causes the solar particle alert, or clearing dust clears radiation.",
+      "A shelter eliminates radiation or supplies a measured protection percentage.",
+      "A door, fan, suit or any arbitrary water container alone establishes radiation protection.",
+      "Internal ventilation means opening a Mars habitat to the outside atmosphere.",
+      "The fictional alert duration is a real solar-particle travel time, dose threshold or forecast."
+    ],
+    "sourceIds": ["rad-particles", "rad-shelter", "rad-ventilation", "rad-dust", "rad-donki", "rad-flare-em", "rad-flare-class", "rad-mars-atmosphere", "rad-units"]
+  },
+  "sources": [
+    {
+      "id": "rad-particles",
+      "title": "Positive, Negative or Neutral, It All Matters: NASA Explains Space Radiation",
+      "url": "https://www.nasa.gov/humans-in-space/positive-negative-or-neutral-it-all-matters-nasa-explains-space-radiation/",
+      "recordId": "NASA HRP article, 2017-09-21; updated 2023-10-12",
+      "retrievedUtc": "2026-11-15",
+      "units": "qualitative; no dose value",
+      "claim": "Energetic particle radiation is invisible. Galactic cosmic rays are difficult to shield; collisions in shielding can create secondary radiation. NASA uses instruments to measure energetic radiation.",
+      "gameplayInterpretation": "Trust a fictional instrument and a planned protective response. Ending one solar-particle alert does not establish zero background radiation.",
+      "limitations": "An explanatory article, not a particle spectrum, local monitor reading, protection coefficient or personal dose calculation.",
+      "archived": true,
+      "readCoverage": "Full article body read, including the particle/shielding discussion and instrument paragraph; navigation and unrelated promotional links excluded."
+    },
+    {
+      "id": "rad-shelter",
+      "title": "Challenges of Spaceflight: Dealing with Space Radiation",
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/11/np-2014-03-001-jsc-orion_radiation_handout.pdf",
+      "recordId": "NP-2014-03-001-JSC, page 2, Countermeasures and Orion's Space Radiation Protection",
+      "retrievedUtc": "2026-11-15",
+      "units": "qualitative; no shielding factor",
+      "claim": "NASA describes extra-shielded shelter for solar particle events, hydrogen-rich material such as water, and use of onboard supplies, food and equipment around Orion's shelter.",
+      "gameplayInterpretation": "Use an already planned protected storm room with water/supply shielding shown as context. The schematic room has no calculated protection value.",
+      "limitations": "Historical Orion concept/education material, not measured Mars habitat performance. Use its shelter principle only; do not adopt its absolute GCR shielding wording or its broad UV classification as universal physics.",
+      "archived": true,
+      "readCoverage": "Both PDF pages fully read as extracted text. Only page 2 shelter/materials content is adopted."
+    },
+    {
+      "id": "rad-ventilation",
+      "title": "NASA Spaceflight Human-System Standard, Volume 2: Natural and Induced Environments, Atmospheric Ventilation",
+      "url": "https://www.nasa.gov/reference/6-0-natural-and-induced-environments-vol-2/",
+      "recordId": "NASA-STD-3001 Volume 2, sections 6.2.7.1 and 6.2.7.2; requirements V2 6107 and V2 6108",
+      "retrievedUtc": "2026-11-15",
+      "units": "qualitative use of ventilation requirements; numerical rates/medical limits not imported",
+      "claim": "Occupied habitat ventilation prevents carbon-dioxide and thermal pockets; off-nominal occupied spaces also require control of their internal atmosphere.",
+      "gameplayInterpretation": "Keep the storm room's closed-cabin air circulation working. This is a life-support requirement separate from particle shielding.",
+      "limitations": "The cited sections were read, not the entire standard. Real fire/toxic-release and suited-operation exceptions exist; this scenario includes none. A fan alone does not supply oxygen or remove carbon dioxide.",
+      "archived": true,
+      "readCoverage": "Sections 6.2.7.1 and 6.2.7.2, including their rationales and stated exceptions, fully read. Whole standard not read."
+    },
+    {
+      "id": "rad-units",
+      "title": "NASA Space Radiation Analysis Group: Frequently Asked Questions",
+      "url": "https://srag.jsc.nasa.gov/SpaceRadiation/FAQ/FAQ.cfm",
+      "recordId": "SRAG FAQ, How is radiation measured?; updated 2025-09-24",
+      "retrievedUtc": "2026-11-15",
+      "units": "Gy and rad: absorbed dose; Sv, mSv and rem: dose equivalent; 1 Gy = 100 rad; 1 Sv = 100 rem; 1 mSv = 0.001 Sv",
+      "claim": "Absorbed dose is energy deposited per mass: 1 Gy = 1 J/kg. Dose equivalent applies radiation quality weighting and is expressed in sieverts or rem. Gray and sievert are different quantities despite sharing J/kg dimensions.",
+      "gameplayInterpretation": "Keep historical absorbed-dose and dose-equivalent notes distinctly labelled. The playable alert has neither quantity.",
+      "limitations": "No universal Gy-to-Sv conversion for the mixed space-radiation field is provided. Historical comparison tables and exposure limits on this FAQ are not imported.",
+      "archived": true,
+      "readCoverage": "Full FAQ page read. Only its measurement definitions and unit table are adopted."
+    },
+    {
+      "id": "rad-dust",
+      "title": "10 Things: Dust in the Wind (on Mars and Well Beyond)",
+      "url": "https://science.nasa.gov/solar-system/planets/mars/10-things-dust-in-the-wind-on-mars-and-well-beyond/",
+      "recordId": "NASA Science article, 2022-07-26, section 5: Dust Storms Are Common on Mars",
+      "retrievedUtc": "2026-11-15",
+      "units": "qualitative; no solar-power percentage imported",
+      "claim": "Martian dust storms lift atmospheric dust and can affect solar-energy availability.",
+      "gameplayInterpretation": "The preceding dust/solar-power problem concerns available sunlight. The later solar-particle alert is a separate fictional event with a separate monitor.",
+      "limitations": "No causal dust-to-solar-particle link, event timing, radiation effect or power-loss coefficient is supplied by this source. Event separation is a conservative game-design rule.",
+      "archived": true,
+      "readCoverage": "Introduction and sections 1 through 10 read as text, except the closing portion of section 10. Section 5 fully read and solely adopted. Embedded videos not played."
+    },
+    {
+      "id": "rad-donki",
+      "title": "CCMC DONKI System",
+      "url": "https://ccmc.gsfc.nasa.gov/tools/DONKI/",
+      "recordId": "DONKI system overview, Rules-of-the-Road and M2M_CATALOG event types FLR, SEP and CME; page retrieved 2026-11-15",
+      "retrievedUtc": "2026-11-15",
+      "units": "event classifications/identifiers; no astronaut dose units",
+      "claim": "DONKI catalogs linked space-weather observations, analyses and model outputs. Solar flares, solar energetic particle events and coronal mass ejections are distinct catalog event types. NASA identifies the information as research/prototyping quality.",
+      "gameplayInterpretation": "Use a dated DONKI record as historical context only. The game's local alert is fictional and separately authored.",
+      "limitations": "A flare class or linked event alone lacks local particle spectra, propagation, atmosphere, shielding and tissue transport needed to calculate an astronaut dose. That nonconversion rule is a design inference, not a DONKI dose product.",
+      "archived": true,
+      "readCoverage": "Full system overview page read. No DONKI event API response was newly retrieved for this radiation chapter."
+    },
+    {
+      "id": "rad-flare-em",
+      "title": "Solar Flares FAQs",
+      "url": "https://science.nasa.gov/blogs/solar-cycle-25/2022/06/10/solar-flares-faqs/",
+      "recordId": "NASA Goddard Solar Cycle 25 FAQ, 2022-06-10; updated 2025-04-17",
+      "retrievedUtc": "2026-11-15",
+      "units": "qualitative electromagnetic radiation and energetic particles",
+      "claim": "A flare emits light across the electromagnetic spectrum. A coronal mass ejection is a plasma/magnetic-field eruption; energetic particle events are related solar-eruption phenomena with different effects.",
+      "gameplayInterpretation": "Describe the chapter as a particle alert. Do not present visible sunlight, flare light, a CME and an arriving particle population as the same measured signal.",
+      "limitations": "Related phenomena can occur together. Distinguishing them does not imply that they are unconnected or that all solar events produce a local Mars particle alert.",
+      "archived": true,
+      "readCoverage": "Full FAQ article body read. Linked videos not played and their content not adopted."
+    },
+    {
+      "id": "rad-flare-class",
+      "title": "NASA/Marshall Solar Physics: Solar Flares",
+      "url": "https://solarscience.msfc.nasa.gov/flares.shtml",
+      "recordId": "NASA Marshall Solar Physics, Solar Flares, Flare Characteristics",
+      "retrievedUtc": "2026-11-15",
+      "units": "X-ray flux classification; no numeric flux imported",
+      "claim": "Flare classes characterize brightness in X-rays, rather than absorbed dose in a crew member.",
+      "gameplayInterpretation": "A historical M- or X-class label may support a discovery note, but never drives a rad, Gy or mSv meter.",
+      "limitations": "The page does not provide local particle fluence, Mars transport or shielding calculations; the no-dose mapping is an inference from the quantities' different meanings.",
+      "archived": true,
+      "readCoverage": "Full article text read, including Flare Characteristics, Flare Observations and Flares and Magnetic Shear. Linked media/papers not retrieved."
+    },
+    {
+      "id": "rad-mars-atmosphere",
+      "title": "Mars' Surface Radiation Environment Measured with the Mars Science Laboratory's Curiosity Rover: atmospheric context",
+      "url": "https://www.scienceintheclassroom.org/sites/default/files/research-papers/1244797.full_.pdf",
+      "recordId": "Hassler et al. (2014), Science 343, 1244797; DOI:10.1126/science.1244797; pages 1-2",
+      "retrievedUtc": "2026-11-15",
+      "units": "qualitative atmospheric/secondary-particle context; no shielding coefficient imported",
+      "claim": "Mars' atmosphere changes the incoming particle field and produces secondaries. Surface and spacecraft-cruise radiation environments differ.",
+      "gameplayInterpretation": "Explain shielding as a planning problem; a surface room is not an ISS, lunar or interplanetary vehicle measurement.",
+      "limitations": "Do not transfer a result among locations, spectra or shield geometries.",
+      "archived": true,
+      "readCoverage": "Complete seven-page PDF text read. Supplementary files/referenced papers not read; extraction mangles some micro symbols, so those values are not adopted."
+    },
+    {
+      "id": "rad-rad-absorbed-2012-2013",
+      "title": "Curiosity RAD historical Mars-surface absorbed-dose rate",
+      "url": "https://www.scienceintheclassroom.org/sites/default/files/research-papers/1244797.full_.pdf",
+      "recordId": "Hassler et al. (2014); DOI:10.1126/science.1244797; Table 1, Mars surface, GCR-only E-detector row",
+      "retrievedUtc": "2026-11-15",
+      "units": "mGy/day (absorbed-dose rate)",
+      "claim": "RAD reported 0.21 +/- 0.04 mGy/day in its tissue-like E detector for GCRs at Gale crater during the first approximately 300 sols in 2012-2013.",
+      "gameplayInterpretation": "Optional historical reading only.",
+      "limitations": "Published uncertainty retained. Not a present Mars forecast, crew dose or shelter result.",
+      "archived": true,
+      "readCoverage": "Complete PDF text read; Table 1 and surrounding Results and Discussion checked."
+    },
+    {
+      "id": "rad-rad-equivalent-2012-2013",
+      "title": "Curiosity RAD historical Mars-surface dose-equivalent rate",
+      "url": "https://www.scienceintheclassroom.org/sites/default/files/research-papers/1244797.full_.pdf",
+      "recordId": "Hassler et al. (2014); DOI:10.1126/science.1244797; Table 1, Mars surface, GCR-only dose-equivalent row",
+      "retrievedUtc": "2026-11-15",
+      "units": "mSv/day (dose-equivalent rate)",
+      "claim": "The same study derived 0.64 +/- 0.12 mSv/day using quality-factor weighting for that historical Mars-surface GCR environment.",
+      "gameplayInterpretation": "Optional unit-comparison context only.",
+      "limitations": "Published uncertainty retained. A derived quantity, not absorbed dose, effective organ dose or a universal Gy-to-Sv factor.",
+      "archived": true,
+      "readCoverage": "Complete PDF text read; Table 1 and Materials and Methods dose-equivalent definition checked."
+    }
+  ]
+}

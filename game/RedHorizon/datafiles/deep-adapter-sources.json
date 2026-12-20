@@ -1,0 +1,230 @@
+{
+  "status": "Root-owned native adapters; imported member models retain separate provenance",
+  "records": [
+    {
+      "source": "web/red-horizon/opening.js",
+      "local": "game/RedHorizon/scripts/scr_opening/scr_opening.gml",
+      "source_sha256": "b70772c6a72795c0a8ee83921960b1c7a2371e99f88f826a6453cd984c9b7dde",
+      "local_sha256": "1238999f2fc0283763e4041bb7f27e493e0cf8017f32de8298d0ae83220ffff2",
+      "interpretation": "Root-owned native rule transcription"
+    },
+    {
+      "source": "web/red-horizon/radiation.js",
+      "local": "game/RedHorizon/scripts/scr_radiation/scr_radiation.gml",
+      "source_sha256": "5288e17742e5b197fd0f6465c72caf91131254578ec61b5a1f6511d0d86e8203",
+      "local_sha256": "2402fa0d6d8b9e3dda8a8e97fe813bb261a03c0d195052fcb79e1e65a44feec2",
+      "interpretation": "Root-owned native rule transcription and code-native drawing"
+    },
+    {
+      "source": "web/red-horizon/narrative.js",
+      "local": "game/RedHorizon/datafiles/deep-story.json",
+      "source_sha256": "eaf5dec7d0b55a487088c2796ba0dc9c7c2ab56d09b74ed1324a877334be1d1a",
+      "local_sha256": "3b4f1f161e288d19d9214f974f0c5f467ac80b04f47b298c6ece553c378eb284",
+      "interpretation": "Content adapter with ASCII punctuation for native font"
+    },
+    {
+      "source": "web/red-horizon/data/science-catalog-v3.json",
+      "local": "game/RedHorizon/datafiles/science-catalog-v3.json",
+      "source_sha256": "577982b9859cfa08e67e41b9ba957032e5d2922620b2469124cda1b4140cbdcc",
+      "local_sha256": "577982b9859cfa08e67e41b9ba957032e5d2922620b2469124cda1b4140cbdcc",
+      "interpretation": "Exact curated offline source snapshot"
+    },
+    {
+      "source": "web/red-horizon/data/osdr-study.json",
+      "local": "game/RedHorizon/datafiles/osdr-study.json",
+      "source_sha256": "b916c94374ffaedd28febad0eb96e992b4ece6a1fa5df9814416d0cde27af5e4",
+      "local_sha256": "b916c94374ffaedd28febad0eb96e992b4ece6a1fa5df9814416d0cde27af5e4",
+      "interpretation": "Exact curated offline OSDR metadata snapshot"
+    },
+    {
+      "source": "web/red-horizon/data/radiation-science.json",
+      "local": "game/RedHorizon/datafiles/radiation-science.json",
+      "source_sha256": "a474e75b9edda462e4384d1278b1d1ee9fa9c341e42d77379692ddb67015ab8f",
+      "local_sha256": "a474e75b9edda462e4384d1278b1d1ee9fa9c341e42d77379692ddb67015ab8f",
+      "interpretation": "Exact qualitative radiation provenance ledger"
+    },
+    {
+      "source": "web/red-horizon/CITATIONS.md",
+      "local": "game/RedHorizon/datafiles/CITATIONS.md",
+      "source_sha256": "9a2c388e2f3031322d3087ab2b756041a2ffd3f6e42d90b3aad4bd77683bd6c7",
+      "local_sha256": "9a2c388e2f3031322d3087ab2b756041a2ffd3f6e42d90b3aad4bd77683bd6c7",
+      "interpretation": "Exact compiled public citation document"
+    },
+    {
+      "source": "web/red-horizon/difficulty.js",
+      "local": "game/RedHorizon/datafiles/difficulty.json",
+      "interpretation": "Exact serialized difficulty profile values; GML rules in scr_controls",
+      "source_sha256": "28efe3fd5be38825d847cf0d6ca1dd54d9ad53a376ac41b9bef3ee8303d1d5d8",
+      "local_sha256": "243582248c1b8757d06caaf32bd3681750b72a79b2483ed045654a7f27789669"
+    },
+    {
+      "source": "web/red-horizon/terrain.js",
+      "local": "game/RedHorizon/scripts/scr_controls/scr_controls.gml",
+      "interpretation": "Exact seeded geometry and ordered LCG draws; browser golden vector verified",
+      "source_sha256": "3802f4470c58b342aeed25850662889e00b02ef8e2cd5d0f3a4f2063b452d4a8",
+      "local_sha256": "0d0ebed780e35c9fe62993a3851007e11e8d620918a2a578da4f82ddc23ccf6d"
+    },
+    {
+      "source": "web/red-horizon/route-challenge.js",
+      "local": "game/RedHorizon/scripts/scr_routes/scr_routes.gml",
+      "interpretation": "Root-owned native lane geometry/timing/drawing transcription",
+      "source_sha256": "edb77fc1dc04057a6cdfe8f1ac935594586fa0436676e81ed35f26c5fa5e3689",
+      "local_sha256": "e9ac3eb2c59f6574aaa4f8621e8e55ddeb19b0896d256ead4450ea7977f440a9"
+    },
+    {
+      "source": "web/red-horizon/route-bridge.js",
+      "local": "game/RedHorizon/scripts/scr_routes/scr_routes.gml",
+      "interpretation": "Native wrappers preserve checkpoint and knowledge semantics",
+      "source_sha256": "606207d98ea42c43eea6cce309e08437ce5f48588dbfc3bea322fadc066e593e",
+      "local_sha256": "e9ac3eb2c59f6574aaa4f8621e8e55ddeb19b0896d256ead4450ea7977f440a9"
+    },
+    {
+      "source": "web/red-horizon/station-challenges.js",
+      "local": "game/RedHorizon/scripts/scr_stations/scr_stations.gml",
+      "interpretation": "Root-owned hands-on task transcription; spatial controls and once-only success guard, fictional geometry/channels.",
+      "source_sha256": "87e70db8be501757c2b4c99bcbbb067d9aaba78bfd16f77d4388a414d56641a9",
+      "local_sha256": "4d339dfc3a0e00d0b7fc3d6ec4db881a018332aed406d483f18595a47840e36a"
+    },
+    {
+      "source": "web/red-horizon/engine.js",
+      "local": "game/RedHorizon/scripts/scr_stations/scr_stations.gml",
+      "interpretation": "Host station entry, frozen world and success transaction integration.",
+      "source_sha256": "9c68a729ffe1d7d62845b60040a3be192583fae1d54c47933005f97056a7b5ed",
+      "local_sha256": "4d339dfc3a0e00d0b7fc3d6ec4db881a018332aed406d483f18595a47840e36a"
+    },
+    {
+      "source": "web/red-horizon/campaign.js",
+      "local": "game/RedHorizon/scripts/scr_campaign/scr_campaign.gml",
+      "interpretation": "Campaign close-up bindings and existing resource/flag consequences.",
+      "source_sha256": "384f57d50e7042b785da58d69ba16ab46f36d238883a36aa1e73b7a89bf1f14c",
+      "local_sha256": "70216ad534dfcbf4f622e461813500df24dd4b8bdce0d6c3ad96a18d47b86cee"
+    },
+    {
+      "source": "web/red-horizon/solar.js",
+      "local": "game/RedHorizon/scripts/scr_solar_hands/scr_solar_hands.gml",
+      "interpretation": "Solar storm all-clear, easy movement cleaning and isolated connector matching.",
+      "source_sha256": "0544a54bc52f6969e9411930e1813e2eb92dfbb325234b2b21fe1b80911b620f",
+      "local_sha256": "9baed273d2ccb2838153b7bba6931425b9a44159580b7016a7aacd1cb744441e"
+    },
+    {
+      "source": "web/red-horizon/members/stage6/spacewalk.js",
+      "local": "game/RedHorizon/scripts/scr_solar_hands/scr_solar_hands.gml",
+      "interpretation": "Adapted connector state/controls; imported upstream records retained separately.",
+      "source_sha256": "79b20d6ddfdaa32c81fceb398115139aca3b0be75dd101c880d45e1b62bea98f",
+      "local_sha256": "9baed273d2ccb2838153b7bba6931425b9a44159580b7016a7aacd1cb744441e"
+    },
+    {
+      "source": "web/red-horizon/members/stage8/campaign/explore.js",
+      "local": "game/RedHorizon/scripts/scr_survey/scr_survey.gml",
+      "interpretation": "Direct controlled survey adapter retains original16/40 fictional battery cost and once-only science reward.",
+      "source_sha256": "ddc6527c34555d1e427a5a26d47a00f947e72ddf88e4d164f2f064188a26a387",
+      "local_sha256": "f9d6f007512f3b920ce0e57a47bd21f9760d9f1b70921f114a16ba19456cbbe8"
+    },
+    {
+      "source": "web/red-horizon/fonts/Nunito.ttf",
+      "local": "game/RedHorizon/datafiles/Nunito.ttf",
+      "interpretation": "Exact official Nunito font bytes; primary UI family with DejaVu fallback.",
+      "source_sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+      "local_sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207"
+    },
+    {
+      "source": "web/red-horizon/fonts/OFL.txt",
+      "local": "game/RedHorizon/datafiles/Nunito-OFL.txt",
+      "interpretation": "Exact SIL Open Font License1.1 required notice.",
+      "source_sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+      "local_sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+    },
+    {
+      "source": "web/red-horizon/fonts/provenance.json",
+      "local": "game/RedHorizon/datafiles/nunito-font-provenance.json",
+      "interpretation": "Exact typography provenance; not scientific data.",
+      "source_sha256": "eb1b7cbf9ae0eed70baf6de199929370a2bea6773de71f49cd76beeb624a033f",
+      "local_sha256": "eb1b7cbf9ae0eed70baf6de199929370a2bea6773de71f49cd76beeb624a033f"
+    },
+    {
+      "source": "web/red-horizon/homecoming.js",
+      "local": "game/RedHorizon/scripts/scr_homecoming/scr_homecoming.gml",
+      "interpretation": "Native model transcription for physical recovery, public celebration, three sample-dependent analyses and guarded credits.",
+      "source_sha256": "ae5ac30d8d638ef9efc6fab594604c5fe06c30e101dd26230371f7deb9aaeb12",
+      "local_sha256": "4d628eedab50aeb7a21e8c1bd61c275ea1d2a001ee896076fc39de63a8241299"
+    },
+    {
+      "source": "web/red-horizon/homecoming-draw.js",
+      "local": "game/RedHorizon/scripts/scr_homecoming/scr_homecoming.gml",
+      "interpretation": "Native original visual homecoming scenes; uses canonical model fields, no scientific measurements.",
+      "source_sha256": "a4a5db484a80a7f23e42f95e7d3525a07be17c3fa707910f0e947962592e1456",
+      "local_sha256": "4d628eedab50aeb7a21e8c1bd61c275ea1d2a001ee896076fc39de63a8241299"
+    },
+    {
+      "source": "web/red-horizon/data/homecoming-science.json",
+      "local": "game/RedHorizon/datafiles/homecoming-science.json",
+      "interpretation": "Exact NASA-backed qualitative framing and synthetic result branches.",
+      "source_sha256": "4147a400e32aaa312b81fde9d8cbb338a00cb1ec5925d508c8dc5b45d810aa2d",
+      "local_sha256": "4147a400e32aaa312b81fde9d8cbb338a00cb1ec5925d508c8dc5b45d810aa2d"
+    },
+    {
+      "source": "web/red-horizon/credits-roll.js",
+      "local": "game/RedHorizon/datafiles/creator-credits.json",
+      "interpretation": "Canonical approved human creator roles and required source/asset attribution; scrolling rules32px/s and4x fast-forward.",
+      "source_sha256": "52f41e77ad0d976c1b2843623383e309c5e8098b64b015f9ece76b1be30a66fe",
+      "local_sha256": "66986a6bba54acf691850204d5ab8d451ff140662274182ee68810625a8ceda4"
+    },
+    {
+      "source": "web/red-horizon/relay-camera.js",
+      "local": "game/RedHorizon/scripts/scr_stations/scr_stations.gml",
+      "interpretation": "Wide camera pointing servo task; fictional pixels/lock time rather than measured RF alignment.",
+      "source_sha256": "1b4670063a87c97d71dba27950d592e24cb3c8194fc47dd0247ece59a7a795ba",
+      "local_sha256": "4d339dfc3a0e00d0b7fc3d6ec4db881a018332aed406d483f18595a47840e36a"
+    },
+    {
+      "source": "web/red-horizon/main.js",
+      "local": "game/RedHorizon/scripts/scr_photo_moments/scr_photo_moments.gml",
+      "interpretation": "Native photo milestone and guarded dismissal adapter; pauses underlying simulation with canonical short facts.",
+      "source_sha256": "59cb735002fbded8243d168f9434d28091d8bb4169f3dcc2273c9c20fd6212af",
+      "local_sha256": "6d3591eb8f902de63187c367fdd5d85247ed57908a2028803639756bdcb171aa"
+    },
+    {
+      "source": "web/red-horizon/nasa-media/provenance.json",
+      "local": "game/RedHorizon/datafiles/nasa-photo-provenance.json",
+      "interpretation": "Adapted native photo provenance retains original URLs, records, credits, units and unchanged image hashes.",
+      "source_sha256": "7054e04ba7df0e58d1ab303937fbd1ff5ecb891f05a5e4d2fb9d95f37ba4926b",
+      "local_sha256": "bb72272d7a390c7526ca3bbb8f50869ef3965d01e3f35f066938f6844f1c961d"
+    },
+    {
+      "source": "web/red-horizon/nasa-media/earth-apollo17.jpg",
+      "local": "game/RedHorizon/datafiles/nasa-earth-apollo17.jpg",
+      "interpretation": "Exact original NASA-published photographic bytes; contained display and required credits.",
+      "source_sha256": "13419b34c17722be52b4a71a7f0beb3ecc8673183c8a2cee8572d5cd9bbe3f93",
+      "local_sha256": "13419b34c17722be52b4a71a7f0beb3ecc8673183c8a2cee8572d5cd9bbe3f93"
+    },
+    {
+      "source": "web/red-horizon/nasa-media/insight-dust.jpg",
+      "local": "game/RedHorizon/datafiles/nasa-insight-dust.jpg",
+      "interpretation": "Exact original NASA-published photographic bytes; contained display and required credits.",
+      "source_sha256": "89f33b2472e2bddafe1f063da03cc5cbe5e30af4a6c843a7a63dea2b95352728",
+      "local_sha256": "89f33b2472e2bddafe1f063da03cc5cbe5e30af4a6c843a7a63dea2b95352728"
+    },
+    {
+      "source": "web/red-horizon/nasa-media/perseverance-landing.jpg",
+      "local": "game/RedHorizon/datafiles/nasa-perseverance-landing.jpg",
+      "interpretation": "Exact original NASA-published photographic bytes; contained display and required credits.",
+      "source_sha256": "192c8d954b51ea35aa1d4fc0851698e1047c19724317656c01574c31ee1512a0",
+      "local_sha256": "192c8d954b51ea35aa1d4fc0851698e1047c19724317656c01574c31ee1512a0"
+    },
+    {
+      "source": "web/red-horizon/nasa-media/perseverance-sample.jpg",
+      "local": "game/RedHorizon/datafiles/nasa-perseverance-sample.jpg",
+      "interpretation": "Exact original NASA-published photographic bytes; contained display and required credits.",
+      "source_sha256": "4733d7e255eb3305316044614bcf9528b893fcb55377a87ee7a79f9605b4b20d",
+      "local_sha256": "4733d7e255eb3305316044614bcf9528b893fcb55377a87ee7a79f9605b4b20d"
+    },
+    {
+      "source": "web/red-horizon/nasa-media/phoenix-ice.jpg",
+      "local": "game/RedHorizon/datafiles/nasa-phoenix-ice.jpg",
+      "interpretation": "Exact original NASA-published photographic bytes; contained display and required credits.",
+      "source_sha256": "a1d8dae2720d70f1858196adde1972f593f508c99cc76718ea1564bde193ef5d",
+      "local_sha256": "a1d8dae2720d70f1858196adde1972f593f508c99cc76718ea1564bde193ef5d"
+    }
+  ],
+  "verification_scope": "Focused current runtime assertions include homecoming/difficulty/stations and native full-screen photo decoding/dismissal. Prior release evidence remains separate; no new full native manual/audio/X11 or RDP sweep claimed."
+}

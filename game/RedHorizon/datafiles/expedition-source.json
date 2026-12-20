@@ -1,0 +1,34 @@
+{
+  "commit": "8e375e8e6881053ad3f46b791bfc9d68e3f57eae",
+  "files": [
+    {
+      "source": "/srv/gamedev/projects/sudarshan/junior-astronaut-mission-trainer/native/expedition/explore.gml",
+      "local": "game/RedHorizon/scripts/scr_explore_model/scr_explore_model.gml",
+      "upstream_sha256": "20fcf5c71e840d3c94edd6703295d0cc96c70c0f62a6c1a5a0e9b614de7d5443",
+      "local_sha256": "b5b34fb3fa0f306ad3dcfdc7d640be5b980079d99d753f15637791b36e7e6c2c"
+    },
+    {
+      "source": "/srv/gamedev/projects/sudarshan/junior-astronaut-mission-trainer/native/expedition/final.gml",
+      "local": "game/RedHorizon/scripts/scr_return_model/scr_return_model.gml",
+      "upstream_sha256": "4d31a34f2d25b9eca927ea3ee9d2eb744f722c1c013fed4a9aca3e11fe2d5bab",
+      "local_sha256": "3f325ab4602df4245fa35cff27630300c04a2ed7cee50d1e5a3577518e819764"
+    },
+    {
+      "source": "/srv/gamedev/projects/sudarshan/junior-astronaut-mission-trainer/src/data/stage08.json",
+      "local": "game/RedHorizon/datafiles/stage08.json",
+      "upstream_sha256": "71d18d737f3847865acabf73d30a14530c0c02c13976b7b5b0f15fc4f5a9e833",
+      "local_sha256": "71d18d737f3847865acabf73d30a14530c0c02c13976b7b5b0f15fc4f5a9e833"
+    },
+    {
+      "source": "/srv/gamedev/projects/sudarshan/junior-astronaut-mission-trainer/src/data/return.json",
+      "local": "game/RedHorizon/datafiles/return.json",
+      "upstream_sha256": "a6156210c5b0c7190d8c0daa59ebd2dfe7141efbfc37cd37974b6caff211f067",
+      "local_sha256": "c67f698d41b3f2331a58bd4bdbd3967768a744c9a40b43562a19baf3906ae02e"
+    }
+  ],
+  "compiler_adaptations": [
+    "Standalone prefix increment in an if body changed to +=1.",
+    "Nested ternaries expanded or parenthesized for GML LTS parser."
+  ],
+  "root_adaptations_2026_11_15": "Return config uses the owner-requested skippable9-second cruise; imported rules retain separate source hashes. Host adds physical homecoming/ending flow."
+}

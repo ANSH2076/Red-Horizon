@@ -1,0 +1,81 @@
+{
+  "title": "The Journey Home",
+  "balanceLabel": "Invented game balance values; resource points are not physical mission supplies.",
+  "maxStepSeconds": 0.05,
+  "interactionRadius": 64,
+  "messageSeconds": 8,
+  "defaults": {
+    "power": 70,
+    "oxygen": 90,
+    "water": 60,
+    "food": 50,
+    "fuel": 80,
+    "crewHealth": 90,
+    "scienceScore": 0,
+    "battery": 20,
+    "spareParts": 5
+  },
+  "requiredSupplies": {
+    "power": 20,
+    "oxygen": 35,
+    "water": 20,
+    "food": 15,
+    "fuel": 35
+  },
+  "minimumCrewHealth": 60,
+  "consequences": {
+    "greenhouseDamaged": {
+      "food": 4
+    },
+    "powerShortage": {
+      "power": 6
+    }
+  },
+  "cachedSupplies": {
+    "power": 32,
+    "oxygen": 40,
+    "water": 25,
+    "food": 24,
+    "fuel": 40
+  },
+  "durations": {
+    "weather": 4,
+    "stormWarning": 10,
+    "stormCleared": 2,
+    "supplies": 8,
+    "crew": 4,
+    "restExtra": 6,
+    "sampleExtra": 6,
+    "departure": 8,
+    "journey": 9
+  },
+  "facts": [
+    {
+      "title": "Wait for a safe departure",
+      "text": "Mars has thin air and dust storms. Our weather check is a simplified game safety step.",
+      "sourceURL": "https://science.nasa.gov/mars/facts/",
+      "recordID": "NASA Science / Mars / Facts / Atmosphere",
+      "retrievalDate": "2026-11-14",
+      "units": "Qualitative context; no physical measurement imported",
+      "interpretation": "Dust-storm history changes a fictional waiting period, not a calculated launch forecast."
+    },
+    {
+      "title": "A long trip, shown quickly",
+      "text": "Real journeys between Mars and Earth take months. Our short return animation is compressed fiction.",
+      "sourceURL": "https://www.nasa.gov/humans-in-space/pioneering-space-requires-living-off-the-land-in-the-solar-system/",
+      "recordID": "NASA Kennedy / Pioneering Space Requires Living Off the Land in the Solar System",
+      "retrievalDate": "2026-11-14",
+      "units": "Qualitative travel duration: months; game animation duration: seconds",
+      "interpretation": "Archived 2016 concept article provides context only. The 8-second ascent and 9-second skippable cruise are invented pacing, not orbital simulation."
+    },
+    {
+      "title": "Protect the samples",
+      "text": "Careful containment helps protect scientific samples from contamination. The crew can double-bag an unsealed sample before departure.",
+      "sourceURL": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/spacecraft/biological_cleanliness/",
+      "recordID": "NASA/JPL Mars 2020 Landing Press Kit / Spacecraft / Biological Cleanliness",
+      "retrievalDate": "2026-11-14",
+      "units": "Qualitative contamination-control context; no physical measurement imported",
+      "interpretation": "Archived mission press kit informs a fictional sample-containment task. Double-bagging is a game simplification and does not establish real sample-return safety."
+    }
+  ]
+}

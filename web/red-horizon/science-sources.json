@@ -1,0 +1,613 @@
+{
+  "snapshot_type": "curated educational context, not live telemetry",
+  "retrieved": "2026-11-14",
+  "fictional_model": "Future inhabited Mars base, engine fault, fuel and battery amounts, pixel-space gravity, repair steps, power routing, and compressed air recovery are invented game rules. No NASA record establishes this fictional failure sequence. No astronaut radiation dose is calculated.",
+  "records": [
+    {
+      "id": "NASA Science Mars Facts: Size and Distance; Structure; Atmosphere",
+      "url": "https://science.nasa.gov/mars/facts/",
+      "retrieved": "2026-11-14",
+      "units": "qualitative planetary context",
+      "interpretation": "Mars provides the setting. Surface gravity is weaker than Earth's; responsive platform movement and descent are game assistance, not a flight or biomechanical simulation. The existing human base is fictional."
+    },
+    {
+      "id": "NASA The Fact and Fiction of Martian Dust Storms, 2015-09-18",
+      "url": "https://www.nasa.gov/solar-system/the-fact-and-fiction-of-martian-dust-storms/",
+      "retrieved": "2026-11-14",
+      "units": "qualitative dust, sunlight and thin-atmosphere context",
+      "interpretation": "The following chapter may reduce solar generation through atmospheric/array dust. Wind is not represented as an Earth-strength hurricane. This opening contains no live weather or measured dust values."
+    },
+    {
+      "id": "NASA ECLSS: Oxygen Generation System; Air Revitalization System",
+      "url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+      "retrieved": "2026-11-14",
+      "units": "qualitative life-support engineering description",
+      "interpretation": "Real oxygen generation, CO2 removal, ventilation and pressure control are distinct systems. The spare and air unit illustrate crew-guided life-support maintenance; status bars and repair timing are game values. The future Mars system is not claimed to be flight-qualified ISS hardware."
+    },
+    {
+      "id": "NASA Science InSight solar cleaning experiment: sol 884, 2021-05-22",
+      "url": "https://science.nasa.gov/resource/insights-robotic-arm-helps-remove-solar-panel-dust-trickles-sand-in-the-wind/",
+      "retrieved": "2026-11-14",
+      "units": "dated qualitative mission event",
+      "interpretation": "Archived reference for a later dust-cleaning task. InSight trickled sand near a panel; the game must not describe an astronaut brush repair as that exact historical procedure. Not simulated in this opening."
+    },
+    {
+      "id": "NASA Mars Relay Network: Earth-Mars light time",
+      "url": "https://science.nasa.gov/mars/mars-relay-network/",
+      "retrieved": "2026-11-14",
+      "units": "minutes of one-way signal travel, approximately 3 to 22.4 depending on geometry",
+      "interpretation": "Later Earth-control scenes need asynchronous communication or explicit story-time compression. Nearby crew radio in the opening is local, not an instant Earth response."
+    },
+    {
+      "id": "NSSDCA Mars Fact Sheet / bulk and atmosphere / updated 2025-05-19",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+      "retrieved": "2026-11-14",
+      "units": "m/s² mean surface gravity; dimensionless Mars/Earth ratio; W/m² solar irradiance; percent atmospheric composition by volume; hours for rotation and solar day",
+      "values": {
+        "surface_gravity_mean_m_s2": 3.73,
+        "surface_gravity_mars_earth_ratio": 0.38,
+        "solar_irradiance_mars_W_m2": 586.2,
+        "solar_irradiance_earth_W_m2": 1361.0,
+        "co2_percent_by_volume": 95.1,
+        "rotation_period_hours": 24.6229,
+        "solar_day_hours": 24.6597
+      },
+      "interpretation": "Cards round gravity ratio to38%, carbon dioxide to95%, and solar irradiance ratio (586.2/1361.0) to43%. 24.6h describes rotation rounded; a sol is a solar day of about24h40min, not exactly the sidereal rotation period. These facts provide context only and do not set the game physics, air bars or machine rates."
+    },
+    {
+      "id": "NASA Plant Researchers Explore Question of Deep-Space Food Crops / 2016-02-17",
+      "url": "https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops/",
+      "retrieved": "2026-11-14",
+      "units": "Qualitative growing-environment requirements; no numerical crop-yield data imported",
+      "interpretation": "A future Mars greenhouse needs protected pressure, water, light and nutrients; Martian regolith is not garden soil. Greenhouse damage, growth times, food rewards and maintenance choices are fictional. No photograph of a greenhouse concept is used as if an actual Mars farm existed."
+    },
+    {
+      "id": "DONKI-FLR-2024-05-08_2024-05-12",
+      "url": "https://ccmc.gsfc.nasa.gov/DONKI-API/get/FLR?startDate=2024-05-08&endDate=2024-05-12",
+      "retrieved": "2026-11-14",
+      "units": "Count of returned catalog records; catalog flare-class strings; UTC event timestamps",
+      "dataset": "data/donki-flares-2024-05-08-12.json",
+      "dataset_sha256": "cdd4fbbe90b34e1563002f03f164ee444c5fb53b40ebea619ddd5a26bdb85ffa",
+      "archived": true,
+      "quality": "Prototyping and research context",
+      "values": {
+        "returned_records": 76,
+        "unique_flr_ids": 76,
+        "M_class_records": 67,
+        "X_class_records": 9,
+        "highest_class_in_snapshot": "X5.8",
+        "highest_class_record": "2024-05-11T01:10:00-FLR-001",
+        "highest_class_peak_UTC": "2024-05-11T01:23Z"
+      },
+      "rules_url": "https://ccmc.gsfc.nasa.gov/tools/DONKI/",
+      "interpretation": "Read archived event labels and choose report priority. Counts apply only to this retrieved catalog snapshot and are not an exhaustive count of solar flares. The catalog is not a current Mars forecast; no radiation dose, shielding requirement or actual electronics failure is computed. Game signal waits and resource consequences are invented."
+    }
+  ],
+  "art_and_audio": "Original code-native game artwork and procedural equipment-inspired audio. Five unaltered NASA-published photographic JPEGs are packaged separately for optional source-backed science cards. Credits and provenance are recorded below. NASA insignia is not used as a game logo; no NASA review or endorsement is implied.",
+  "original_art_and_audio": "Original code-native pixel artwork. Procedural suit/equipment-inspired audio. No NASA photographs, voice recordings, or official logo are used in the browser opening.",
+  "scope": "Opening source records are preserved. Additional facts, archived DONKI records and photographs support the full-campaign prototype. All simulation resources remain fictional normalized game status.",
+  "media": [
+    {
+      "file": "nasa-media/perseverance-landing.jpg",
+      "record_id": "PIA24428",
+      "title": "High-Resolution Still Image of Perseverance’s Landing",
+      "source_url": "https://science.nasa.gov/resource/high-resolution-still-image-of-perseverances-landing/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/p/i/a/2/PIA24428_Perseverance_Landing-on_mars-800.jpg",
+      "acquired_date": "2021-02-18",
+      "published_date": "2021-02-19",
+      "credit": "NASA/JPL-Caltech",
+      "interpretation": "A real rover sky-crane landing photograph, not a photograph of the fictional crew lander.",
+      "dimensions_pixels": [
+        800,
+        560
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 139234,
+      "sha256": "192c8d954b51ea35aa1d4fc0851698e1047c19724317656c01574c31ee1512a0",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ]
+    },
+    {
+      "file": "nasa-media/perseverance-sample.jpg",
+      "record_id": "PIA24836",
+      "title": "Perseverance’s Selfie at Rochette",
+      "source_url": "https://science.nasa.gov/photojournal/perseverances-selfie-at-rochette/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24836/PIA24836.jpg",
+      "acquired_date": "2021-09-10",
+      "published_date": "2021-09-20",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "interpretation": "Real WATSON mosaic near rock-sampling holes; each selfie version joins57images. The game’s sample and contamination puzzles are fictional.",
+      "dimensions_pixels": [
+        3840,
+        2160
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 1037998,
+      "sha256": "4733d7e255eb3305316044614bcf9528b893fcb55377a87ee7a79f9605b4b20d",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ]
+    },
+    {
+      "file": "nasa-media/insight-dust.jpg",
+      "record_id": "PIA25287",
+      "title": "InSight’s Final Selfie",
+      "source_url": "https://science.nasa.gov/photojournal/insights-final-selfie/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/mars/resources/detail_files/2/6/26761_26761_PIA25287-clean-web.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "acquired_date": "2022-04-24",
+      "published_date": "2022-05-23",
+      "credit": "NASA/JPL-Caltech",
+      "interpretation": "Real archived dust-covered solar panels. The image is a stitched mosaic with unfilled black edges. It does not show the game’s current weather or an astronaut cleaning procedure.",
+      "dimensions_pixels": [
+        1200,
+        675
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 119854,
+      "sha256": "89f33b2472e2bddafe1f063da03cc5cbe5e30af4a6c843a7a63dea2b95352728",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ]
+    },
+    {
+      "file": "nasa-media/phoenix-ice.jpg",
+      "record_id": "PIA10906",
+      "title": "Disappearing Ice",
+      "source_url": "https://science.nasa.gov/photojournal/disappearing-ice/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia10/pia10906/PIA10906.jpg",
+      "acquired_dates": [
+        "2008-06-15",
+        "2008-06-18"
+      ],
+      "published_date": "2008-06-20",
+      "credit": "NASA/JPL-Caltech/University of Arizona/Texas A&M University",
+      "interpretation": "Archived Phoenix trench image. Source describes Sol20/Sol24 ice sublimation over four days; the JPEG is retained unchanged and is not a new drill-site map or proof of drinkable untreated water.",
+      "dimensions_pixels": [
+        512,
+        1024
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 74842,
+      "sha256": "a1d8dae2720d70f1858196adde1972f593f508c99cc76718ea1564bde193ef5d",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ]
+    },
+    {
+      "file": "nasa-media/earth-apollo17.jpg",
+      "record_id": "AS17-148-22727 / NASA SVS30613",
+      "title": "The Blue Marble From Apollo17",
+      "source_url": "https://svs.gsfc.nasa.gov/30613/",
+      "image_url": "https://svs.gsfc.nasa.gov/vis/a030000/a030600/a030613/blue_marble_apollo_17_19721207_print.jpg",
+      "acquired_date": "1972-12-07",
+      "published_date": "2015-07-20",
+      "credit": "NASA / Earth Science and Remote Sensing Unit, Johnson Space Center",
+      "interpretation": "A real Apollo17 photograph prepared by NASA for its hyperwall. It is not a live view from Mars or a prediction of Earth’s appearance at the game’s ending.",
+      "dimensions_pixels": [
+        1024,
+        1024
+      ],
+      "retrieved": "2026-11-14",
+      "bytes": 265324,
+      "sha256": "13419b34c17722be52b4a71a7f0beb3ecc8673183c8a2cee8572d5cd9bbe3f93",
+      "units": "Photographic image pixels; dates are mission/acquisition metadata",
+      "changes": "None by this project. Downloaded NASA-published JPEG or web rendition unchanged.",
+      "usage": "Educational/informational factual display with original credit. No NASA/JPL/Caltech endorsement or separate insignia use. No third-party copyright restriction was marked on the fetched source caption.",
+      "usage_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ]
+    }
+  ],
+  "media_total_bytes": 1637252,
+  "fact_cards": "data/science-cards.json",
+  "archive_summary": "data/donki-summary.json",
+  "member_chapters": {
+    "greenhouse": {
+      "title": "Why this matters",
+      "heading": "A safe little world for plants",
+      "paragraphs": [
+        "Mars has very thin air and is cold. Earth plants need a protected place with enough air pressure, warmth, water, and light to grow.",
+        "A sealed greenhouse keeps its air and water inside. Pumps and heaters help control the conditions. Cracks let air and moisture escape, so fixing them protects our food.",
+        "NASA researchers proposed a sealed, pressurized plant chamber for Mars. Our damaged base and approaching storm are made-up story events. The drone and repair numbers are game rules, not NASA measurements."
+      ],
+      "sources": [
+        {
+          "title": "NASA Mars Greenhouse Experiment Module",
+          "url": "https://ntrs.nasa.gov/citations/20010020470",
+          "recordId": "NTRS 20010020470",
+          "retrieved": "2026-11-14",
+          "published": "2000-07-01",
+          "units": "Qualitative research proposal; no numerical values imported",
+          "interpretation": "Sealed, pressurized chamber with temperature and gas controls supports the need to repair greenhouse leaks.",
+          "status": "Archived research proposal; not a flown Mars greenhouse"
+        },
+        {
+          "title": "NASA Mars Facts",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "recordId": "NASA Science / Mars / Facts / Atmosphere and Climate",
+          "retrieved": "2026-11-14",
+          "units": "Qualitative context; no numerical values imported",
+          "interpretation": "Thin atmosphere and cold conditions mean Earth crops need an engineered environment.",
+          "status": "NASA educational reference"
+        }
+      ],
+      "balanceLabel": "All resource units, costs, battery endurance, positions and science points are invented prototype balance values."
+    },
+    "solar": {
+      "title": "Why this matters",
+      "paragraphs": [
+        "Solar panels turn sunlight into electricity. Dust on a panel blocks some of that light, so the panel makes less power. Dust floating in the sky can block sunlight too.",
+        "NASA's Opportunity rover lost contact during a huge Mars dust storm in 2018. The dark sky kept sunlight from reaching its panels. NASA believes drained batteries ended its mission.",
+        "Here, brushing helps our fictional outpost's panels. It cannot clear dust from the sky! Our oxygen timer, tether and power numbers are game rules, not a real Mars safety guide."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/solar-system/nasas-insight-sees-power-levels-stabilize-after-dust-storm/",
+          "title": "NASA’s InSight Sees Power Levels Stabilize After Dust Storm",
+          "recordId": "NASA/JPL news release 2022-001",
+          "publishedDate": "2022-01-11",
+          "retrievalDate": "2026-11-14",
+          "units": "Qualitative historical context; no numerical dataset imported",
+          "archivedContext": true,
+          "interpretation": "Panel dust and atmospheric dust both reduce available solar energy; Opportunity illustrates the consequences of low solar input. Linear panel-cleaning efficiency, oxygen rates, tether rules and all resource costs are invented simplifications."
+        }
+      ]
+    },
+    "ice": {
+      "schema_version": 1,
+      "chapter": "mars-ice",
+      "retrieval_date": "2026-11-14",
+      "data_mode": "dated archival context snapshot; no live NASA data requests",
+      "sources": [
+        {
+          "title": "Distribution of Buried Ice on Mars",
+          "publisher": "NASA/JPL-Caltech",
+          "source_url": "https://www.jpl.nasa.gov/images/pia26046-distribution-of-buried-ice-on-mars/",
+          "record_id": "PIA26046",
+          "record_id_kind": "NASA/JPL image and contextual map record",
+          "source_date": "2023-10-26",
+          "source_date_kind": "publication date",
+          "retrieval_date": "2026-11-14",
+          "units": {
+            "source": "meters of depth; context describes likely buried water ice in the upper 1 meter",
+            "gameplay": "no measured map pixel or depth value is imported into a resource calculation"
+          },
+          "evidence": "The map combines orbital observations to show likely buried water ice in the upper meter of the Martian surface.",
+          "gameplay_interpretation": "Provides context for an invented marked ice-drilling work area on Mars. It does not identify the chapter's exact drill site or predict its yield.",
+          "limitations": [
+            "Likely ice distribution is not confirmation of a particular playable extraction site.",
+            "No measured extraction rate, available ice inventory, or drilling power requirement is imported.",
+            "NASA imagery is not bundled; chapter artwork is original code-native drawing."
+          ],
+          "archival": true
+        },
+        {
+          "title": "Environmental Control and Life Support Systems (ECLSS)",
+          "publisher": "NASA",
+          "source_url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+          "record_id": "reference/environmental-control-and-life-support-systems-eclss/",
+          "record_id_kind": "NASA reference page path and section identifiers, not a measured dataset ID",
+          "sections": [
+            "Water Recovery System",
+            "Oxygen Generation System"
+          ],
+          "source_date": "2025-04-04",
+          "source_date_kind": "page update date",
+          "retrieval_date": "2026-11-14",
+          "units": {
+            "source": "qualitative engineering context; no numerical efficiency imported",
+            "gameplay": "fictional normalized water, oxygen, and power units"
+          },
+          "evidence": "Water recovery uses multiple filtration and catalytic purification stages with purity testing. Water electrolysis produces oxygen and hydrogen.",
+          "gameplay_interpretation": "Provides context for a simplified sealed melt/filter machine and a water-and-power oxygen machine. A separate drinking-water reserve makes the shared-water trade-off visible.",
+          "limitations": [
+            "ISS water recovery is context, not a validated Martian ice treatment process.",
+            "The chapter is not a prescription for making Martian water potable.",
+            "Hydrogen handling and actual recovery-plant engineering are omitted.",
+            "Water electrolysis is the chapter mechanism; no claim that MOXIE uses water is made."
+          ],
+          "archival": true
+        }
+      ],
+      "inspiration": [
+        {
+          "title": "Turmoil",
+          "source_url": "https://store.steampowered.com/app/361280/Turmoil/",
+          "record_id": "Steam app 361280",
+          "retrieval_date": "2026-11-14",
+          "classification": "official game listing; non-NASA design inspiration, not scientific evidence",
+          "gameplay_interpretation": "Hidden-deposit exploration, surface rigs, and branching extraction lines inspire the interaction loop; chapter art, layouts, wording, and code are original."
+        }
+      ],
+      "game_balance": {
+        "classification": "invented simulation rules, not NASA measurements",
+        "units": "normalized fictional game resource units; rates per simulated second",
+        "capacities": {
+          "power": 32,
+          "ice": 12,
+          "water": 12,
+          "oxygen": 12
+        },
+        "goals": {
+          "crew_reserve": 3,
+          "oxygen": 8
+        },
+        "crew_reserve_storage": "separate from process water; unavailable to oxygen production",
+        "rates": {
+          "drill": {
+            "power": -1,
+            "ice": 1
+          },
+          "melt_filter": {
+            "power": -1,
+            "ice": -1,
+            "water": 1
+          },
+          "oxygen": {
+            "power": -2,
+            "water": -1,
+            "oxygen": 2
+          },
+          "backup_solar": {
+            "power": 4
+          }
+        },
+        "drilling_cutaway": {
+          "classification": "fictional browser minigame rules; not NASA mapped liquid-water aquifers",
+          "geometry_units": "logical canvas pixels; pocket and rock shapes, positions, depths, and scan radii have no measured physical scale",
+          "planning_budget_per_attempt": 200,
+          "budget_units": "invented planning credits for pipe segments; one scan per attempt is free; separate from power",
+          "costs": {
+            "rig": 0,
+            "scan": 0,
+            "pipe_base": 5,
+            "pipe_per_pixel": 0.1
+          },
+          "scan_limit_per_attempt": 1,
+          "base": {
+            "x": 480,
+            "y": 166,
+            "count": 1,
+            "placeable": false,
+            "appearance": "original lunar habitat-style dome, airlock and solar wing"
+          },
+          "ice_goal": 7,
+          "extraction_cost": "one fictional power unit per collected ice unit; throughput is invented game balance",
+          "bore_speed_pixels_per_second": 160,
+          "bore_reveal_radius_pixels": 26,
+          "maximum_ice_per_second_per_rig": 0.8,
+          "retry_preserves": [
+            "seed and map",
+            "revealed pockets and rocks",
+            "scans and exploration notes",
+            "remaining deposits",
+            "collected ice",
+            "remaining power"
+          ],
+          "retry_resets": [
+            "paid pipe layout",
+            "one fixed central base at (480,166)",
+            "planning credits to 200",
+            "free scan allowance to 1"
+          ],
+          "difficulty_target": "roughly 3-4 exploratory attempts; not human-validated and never an artificial attempt-count win gate",
+          "legacy_drill_rate_scope": "the simple automatic drilling rate above belongs to the earlier browser chapter and retained native counterpart"
+        },
+        "reserve_action": "instant transfer up to the remaining crew reserve goal; partial transfers allowed",
+        "solar_access": "E at the crew water stand when no process water needs storing in the crew reserve",
+        "task_rule": "one automatic task at a time; starting another available machine changes the task",
+        "excluded_interpretations": [
+          "physical mass, volume, energy, pressure, efficiency, or safe exposure units",
+          "physiological oxygen or drinking-water requirements",
+          "calculated astronaut radiation dose",
+          "real engineering throughput or potable-water certification"
+        ]
+      }
+    },
+    "life_support": {
+      "retrieved_utc": "2026-11-14",
+      "artifact_type": "separately-maintained-browser-port",
+      "official_gamemaker_export": false,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+          "record_id": "environmental-control-and-life-support-systems-eclss",
+          "record_type": "NASA qualitative reference page; no numerical dataset imported",
+          "page_updated": "2025-04-04",
+          "retrieved_utc": "2026-11-14",
+          "units": "not applicable: qualitative source",
+          "interpretation": "Pressure, oxygen generation, and air cleaning are distinct jobs. Water electrolysis inspires oxygen production with water and power costs. CO2 removal is not simulated."
+        },
+        {
+          "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+          "record_id": "basics-of-space-flight/chapter11-4",
+          "record_type": "NASA qualitative thermal-control reference",
+          "retrieved_utc": "2026-11-14",
+          "units": "not applicable: qualitative source",
+          "interpretation": "Insulation limits heat transfer; heaters require energy. These concepts inspire a fictional insulation repair and battery-powered heating station."
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2023/04/nasa-fy-2020-congressional-justification.pdf",
+          "record_id": "NASA FY2020 Congressional Justification / LSO-9 / Soyuz MS-09 air leak",
+          "record_type": "archived NASA report; historical event 2018-08-30",
+          "retrieved_utc": "2026-11-14",
+          "units": "hole diameter: mm; other material descriptions qualitative",
+          "historical_hole_diameter_mm": 2,
+          "interpretation": "Kapton tape temporarily slowed a hull pinhole leak, then epoxy sealant stabilized pressure. The game combines these named materials into one fictional repair kit. No permanent glass repair or actual curing duration is claimed."
+        }
+      ],
+      "game_values": {
+        "units": "invented normalized status 0–100; not concentration, kPa, Celsius, liters, or watt-hours",
+        "pressure": 58,
+        "oxygen": 44,
+        "temperature": 36,
+        "water": 48,
+        "battery": 64,
+        "note": "All rates, repair times, reserve effects, safe floors, standby recharge, and the failure sequence are invented balance rules. No historical NASA failure or astronaut dose is simulated."
+      },
+      "art": "Original code-drawn cabin and astronaut; no external image assets. System UI font.",
+      "equipment": {
+        "hull_kit": "Kapton tape + epoxy sealant (combined game kit, not a certified product)",
+        "oxygen": "Oxygen Generation Assembly (OGA), an electrolysis-inspired game device",
+        "thermal_wrap": "Multi-layer insulation (MLI)-inspired wrap, fictional placement on game equipment",
+        "heater": "Electric resistance heater, simplified shared power circuit"
+      },
+      "discoveries": {
+        "seal": {
+          "title": "Leak detective!",
+          "fact": "A 2 mm hole leaked spacecraft air. Crew used Kapton tape temporarily, then epoxy sealant to stabilize pressure.",
+          "details": "NASA records this repair on Soyuz MS-09 in August 2018. Our kit combines those named materials for a fictional hull repair. Tape is not a proven permanent fix for shattered glass; real sealant curing is not our quick game timer.",
+          "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2023/04/nasa-fy-2020-congressional-justification.pdf",
+          "recordId": "NASA FY2020 Congressional Justification / LSO-9 / Soyuz MS-09, 2018-08-30",
+          "retrievedUtc": "2026-11-14",
+          "units": "historical hole diameter: millimeters (mm); other information qualitative"
+        },
+        "pressure": {
+          "title": "Air is a team!",
+          "fact": "Cabin pressure and oxygen are different checks. NASA life-support systems manage both.",
+          "details": "Adding oxygen is not the same as fixing a leak or removing carbon dioxide. Our mixed-gas reserve is simplified fictional equipment; the game keeps pressure and oxygen separate.",
+          "sourceUrl": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+          "recordId": "environmental-control-and-life-support-systems-eclss / Overview",
+          "retrievedUtc": "2026-11-14",
+          "units": "not applicable: qualitative reference"
+        },
+        "oxygen": {
+          "title": "Water → breath!",
+          "fact": "An Oxygen Generation Assembly uses electricity to split water into oxygen and hydrogen.",
+          "details": "The process is called electrolysis. NASA describes the oxygen going into cabin air, with hydrogen handled separately. Your game spends water and battery charge; its rates are invented.",
+          "sourceUrl": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+          "recordId": "environmental-control-and-life-support-systems-eclss / Oxygen Generation System",
+          "retrievedUtc": "2026-11-14",
+          "units": "not applicable: qualitative reference"
+        },
+        "insulation": {
+          "title": "Space blanket hero!",
+          "fact": "Multi-layer insulation, or MLI, helps spacecraft retain heat and reflect sunlight.",
+          "details": "NASA describes reflective spacecraft blankets, including those on Cassini. Your equipment wrap borrows that idea; it is a fictional repair, not a flight-qualified heater design.",
+          "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+          "recordId": "basics-of-space-flight/chapter11-4 / Temperature Control Subsystems / MLI",
+          "retrievedUtc": "2026-11-14",
+          "units": "not applicable: qualitative reference"
+        },
+        "heat": {
+          "title": "Heat keeper!",
+          "fact": "Spacecraft use electric resistance heaters to keep equipment within its temperature limits.",
+          "details": "Insulation helps limit heat loss; electric heaters add heat using power. NASA explains both. Your shared oxygen/heater circuit and status bars are simplified game rules.",
+          "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+          "recordId": "basics-of-space-flight/chapter11-4 / Temperature Control Subsystems / electric heaters",
+          "retrievedUtc": "2026-11-14",
+          "units": "not applicable: qualitative reference"
+        }
+      },
+      "reading_design": "One short earned fact after each successful task; optional sourced details pause the mission. Simple text for younger readers with deeper explanations for older children; requested range roughly 7–15."
+    },
+    "exploration": {
+      "title": "Protect the clues from Mars",
+      "paragraphs": [
+        "NASA's Perseverance rover seals samples in tubes so scientists can study them in detail in the future. NASA also works to keep Earth contamination out of Martian samples.",
+        "The purple dots are pretend Earth-origin training tracer from our equipment. They are not Martian life or a real NASA contamination detector. Clear the tracer before sending the sealed Martian dust sample back to the base lab.",
+        "Our drone routes, sample seal, cleanup targets and science points are simplified game rules. There is no race against a dangerous timer."
+      ],
+      "sources": [
+        {
+          "title": "Mars 2020 Biological Cleanliness",
+          "url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/spacecraft/biological_cleanliness/",
+          "recordId": "Mars 2020 Landing Press Kit / Biological Cleanliness",
+          "retrieved": "2026-11-14",
+          "units": "Qualitative context; no numerical values imported",
+          "interpretation": "Keeping Earth-origin contamination out of Mars samples inspires the fictional tracer cleanup. Witness tubes monitor contamination; visible purple targets are entirely invented.",
+          "status": "Archived Mars 2020 landing press kit"
+        },
+        {
+          "title": "Mars Perseverance Rover and Sample Return",
+          "url": "https://science.nasa.gov/mission/mars-sample-return/perseverance-rover/",
+          "recordId": "NASA Science / Mars Sample Return / Mars Perseverance Rover",
+          "retrieved": "2026-11-14",
+          "units": "Qualitative context; no numerical values imported",
+          "interpretation": "Sealed sample tubes for future detailed analysis inspire a simplified automatic Martian dust collection and sealing step.",
+          "status": "NASA educational reference; game transport is fictional"
+        }
+      ],
+      "balanceLabel": "All battery and power units, route durations, science points, positions and tracer motion are invented game balance values. No NASA measurements determine these rules."
+    },
+    "return": [
+      {
+        "title": "Wait for a safe departure",
+        "text": "Mars has thin air and dust storms. Our weather check is a simplified game safety step.",
+        "sourceURL": "https://science.nasa.gov/mars/facts/",
+        "recordID": "NASA Science / Mars / Facts / Atmosphere",
+        "retrievalDate": "2026-11-14",
+        "units": "Qualitative context; no physical measurement imported",
+        "interpretation": "Dust-storm history changes a fictional waiting period, not a calculated launch forecast."
+      },
+      {
+        "title": "A long trip, shown quickly",
+        "text": "Real journeys between Mars and Earth take months. Our brief return sequence is compressed fiction.",
+        "sourceURL": "https://www.nasa.gov/humans-in-space/pioneering-space-requires-living-off-the-land-in-the-solar-system/",
+        "recordID": "NASA Kennedy / Pioneering Space Requires Living Off the Land in the Solar System",
+        "retrievalDate": "2026-11-14",
+        "units": "Qualitative travel duration: months; game animation duration: seconds",
+        "interpretation": "Archived 2016 concept article provides context only. The 8-second ascent and 9-second skippable cruise are invented pacing, not orbital simulation."
+      },
+      {
+        "title": "Protect the samples",
+        "text": "Careful containment helps protect scientific samples from contamination. The crew can double-bag an unsealed sample before departure.",
+        "sourceURL": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/spacecraft/biological_cleanliness/",
+        "recordID": "NASA/JPL Mars 2020 Landing Press Kit / Spacecraft / Biological Cleanliness",
+        "retrievalDate": "2026-11-14",
+        "units": "Qualitative contamination-control context; no physical measurement imported",
+        "interpretation": "Archived mission press kit informs a fictional sample-containment task. Double-bagging is a game simplification and does not establish real sample-return safety."
+      }
+    ]
+  },
+  "story_v3_balance": {
+    "classification": "Invented narrative and flight rules, not NASA trajectory or engineering measurements",
+    "updated": "2026-11-15",
+    "units": "logical canvas pixels and simulated seconds; normalized fictional resource points",
+    "interpretation": "A loose beacon route extends hands-on piloting before a local engineer welcomes the crew. Task progression follows crew-led jobs; task resource consequences remain visible. The central ice station uses a lunar-habitat visual style within the fictional Mars story. This is not an existing lunar or Martian base."
+  },
+  "enhanced_science_v3": {
+    "catalog": "data/science-catalog-v3.json",
+    "osdr_snapshot": "data/osdr-study.json",
+    "radiation_ledger": "data/radiation-science.json",
+    "citations": "CITATIONS.md",
+    "data_mode": "Dated offline primary-source snapshots; no browser API keys or live telemetry",
+    "gameplay_interpretation": "Matched experimental controls inform the seedling comparison. Archived flare records inform a catalog-reading task. A separate fictional local particle alert informs a protected-room and crew ventilation task. No historical record determines a current Mars forecast, shelter factor or astronaut dose."
+  },
+  "technical_references": [
+    {
+      "id": "W3C Web Audio API 1.1",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "retrieved": "2026-11-15",
+      "units": "API specification, no physical measurements",
+      "interpretation": "Original procedural equipment and suit-inspired sounds use the browser audio graph; sounds do not represent airborne audio propagating through vacuum."
+    }
+  ],
+  "assignment_reference": {
+    "id": "Assigned project brief / Junior Astronaut Mission Trainer / 2026 challenge URL",
+    "title": "Challenge reference supplied in the checked-in project brief",
+    "url": "https://www.spaceappschallenge.org/2026/challenges/junior-astronaut-mission-trainer/",
+    "retrieved": "2026-11-15 (reference reviewed in docs/PROJECT_BRIEF.md; live fetch attempted)",
+    "units": "Assignment reference; no measured data imported",
+    "interpretation": "Identifies the challenge URL supplied with the project objectives. The game follows the checked-in brief; this link provides no physics or numerical simulation inputs.",
+    "limitations": "The live reader returned 502 during the retrieval attempt, so page contents were not verified. This reference does not imply NASA review or endorsement of the game."
+  }
+}

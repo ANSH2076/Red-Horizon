@@ -1,0 +1,257 @@
+{
+  "chapters": {
+    "landing": {
+      "id": "landing",
+      "speaker": "Jack / Engineer",
+      "expression": "relieved",
+      "text": "You made it! I am Jack. I kept that welcome lamp on for you. Bring the battery to our airlock. We saved you a place inside.",
+      "choices": [
+        {
+          "id": "continue",
+          "label": "Bring the battery home",
+          "detail": "WASD moves. E picks up or uses nearby equipment."
+        }
+      ]
+    },
+    "handover": {
+      "id": "handover",
+      "speaker": "Emma / Commander",
+      "expression": "relieved",
+      "text": "Steady air. All of us together. We were packing for Earth, then the storm hurt Chloe's greenhouse. Stay for one more shift. We will get everyone home.",
+      "choices": [
+        {
+          "id": "continue",
+          "label": "Help with the handover"
+        }
+      ]
+    },
+    "greenhouse": {
+      "id": "greenhouse:intro",
+      "speaker": "Chloe / Botanist",
+      "expression": "worried",
+      "text": "The storm cracked the greenhouse around our blue-string tray. I promised we would share its first harvest. Scan the walls. I will stay with the seedlings.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Find the greenhouse gaps"
+        }
+      ]
+    },
+    "circuit": {
+      "id": "circuit:intro",
+      "speaker": "Jack / Engineer",
+      "expression": "worried",
+      "text": "I have the backup line. Chloe's tray stays lit. Check the power trace and inverter with me. We will make our welcome lamp steady again.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Find two clues"
+        }
+      ]
+    },
+    "leak": {
+      "id": "leak:intro",
+      "speaker": "Emma / Commander",
+      "expression": "worried",
+      "text": "Everyone comes home. First we stop that hiss. Seal the hull, then share power between oxygen and heat. Jack has the backup line; I have the crew.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Seal our home first"
+        }
+      ]
+    },
+    "solar": {
+      "id": "solar:intro",
+      "speaker": "Jack / Engineer",
+      "expression": "worried",
+      "text": "Chloe's seedlings need light. Storm dust coats the panels, and two connectors failed. We stay sheltered until all-clear. Then reconnect our sunlight. I have your tether.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Investigate the panels"
+        }
+      ]
+    },
+    "radiation": {
+      "id": "radiation:intro",
+      "speaker": "Emma / Commander",
+      "expression": "worried",
+      "text": "Everyone comes inside. This particle alert is separate from dust. Read the monitor, choose our protected room, and keep its ventilation on. I am counting names, leaving nobody behind.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Check the particle alert"
+        }
+      ],
+      "trainingLabel": "TRAINING ALERT",
+      "sourceRefs": [
+        "rad-particles",
+        "rad-shelter",
+        "rad-ventilation",
+        "rad-dust"
+      ]
+    },
+    "ice": {
+      "id": "ice:intro",
+      "speaker": "Noah / Scientist",
+      "text": "I want our sample to reach Earth with us. Find buried ice, filter the water, and save a drinking reserve before making oxygen. I will record the route you discover.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Prepare the ship supplies"
+        }
+      ]
+    },
+    "garden": {
+      "id": "garden:intro",
+      "speaker": "Chloe / Botanist",
+      "expression": "happy",
+      "text": "Our blue-string tray survived. I saved a place for you at dinner. Compare our growing notes fairly, tend the tray, then help me feed and check the crew.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Help with our crew dinner"
+        }
+      ]
+    },
+    "comms": {
+      "id": "comms:intro",
+      "speaker": "Emma / Commander",
+      "text": "Earth should hear all our voices. The signal is scrambled. Check the dish, prepare our crew update, then help Noah check the archived science record.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Find our signal"
+        }
+      ]
+    },
+    "explore": {
+      "id": "explore:intro",
+      "speaker": "Noah / Scientist",
+      "text": "Our treasure is a clue we can trust. Survey the ground, seal a dust sample and clear the pretend Earth tracer. I left a space for your name on its label.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Bring back a careful sample"
+        }
+      ]
+    },
+    "return": {
+      "id": "return:intro",
+      "speaker": "Emma / Commander",
+      "text": "Everyone comes home. That means you, too. Check our people, weather and supplies before we board. I will not close this list until every seat is ready.",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Prepare everyone for home"
+        }
+      ]
+    }
+  },
+  "decisions": {
+    "circuit-evidence": {
+      "chapter": "circuit",
+      "speaker": "Jack / Engineer",
+      "title": "Follow the fault",
+      "text": "Sunlight stays steady, but inverter output cuts out and its fault light glows. Which explanation fits both clues?",
+      "choices": [
+        {
+          "id": "trace-inverter",
+          "label": "Trace the faulty inverter",
+          "detail": "Compare its reading with the tested spare.",
+          "correct": true
+        },
+        {
+          "id": "clean-glass",
+          "label": "Clean the panel glass first",
+          "detail": "Maybe the panels are making too little power.",
+          "feedback": "The sunlight reading stays steady. The inverter output cuts out and its fault light glows. Which device matches those clues?"
+        }
+      ],
+      "correctFeedback": "That fits both clues. Send Earth the evidence, then fit the tested spare if our supplies allow it.",
+      "journal": "A steady input and an intermittent output point to the conversion equipment in this fictional fault. Compare readings with a physical inspection before replacing a part.",
+      "sourceRefs": [
+        "NASA The Fact and Fiction of Martian Dust Storms, 2015-09-18"
+      ]
+    },
+    "plant-comparison": {
+      "chapter": "garden",
+      "speaker": "Chloe / Botanist",
+      "title": "A fair seedling comparison",
+      "sourceRecordId": "OSD-37",
+      "text": "A real NASA plant study compared flight and ground seedlings. How can we compare the groups fairly?",
+      "choices": [
+        {
+          "id": "matched-controls",
+          "label": "Match plant variety and growing conditions",
+          "detail": "Compare flight and ground groups with matching labels.",
+          "correct": true
+        },
+        {
+          "id": "bigger-is-better",
+          "label": "Choose the tallest plant",
+          "detail": "Maybe one tall seedling proves space is better.",
+          "feedback": "One tall plant cannot show what space changed. Compare flight and ground groups with the same plant variety and growing conditions."
+        }
+      ],
+      "correctFeedback": "A matched ground group helps us ask what changed during spaceflight. Now help with our fictional grow tray.",
+      "journal": "OSD-37 compares spaceflight and ground plant material. Match the plant ecotype and experimental conditions when reading the groups. These study records do not establish our fictional greenhouse harvest or prove that space always improves growth.",
+      "sourceRefs": [
+        "OSD-37"
+      ]
+    },
+    "return-plan": {
+      "chapter": "return",
+      "speaker": "Emma / Commander",
+      "title": "People before departure",
+      "text": "The ship can start its engine. Does that mean our crew is ready to leave?",
+      "choices": [
+        {
+          "id": "crew-checklist",
+          "label": "Check people, supplies and weather",
+          "detail": "Then secure the sample and board together.",
+          "correct": true
+        },
+        {
+          "id": "engines-first",
+          "label": "Start the engine and hurry aboard",
+          "detail": "We can finish the checks on the way.",
+          "feedback": "An engine cannot check our people, supplies or weather. Complete those checks here, then secure the sample and board together."
+        }
+      ],
+      "correctFeedback": "Agreed. Check the real stations before boarding. A good plan still needs the work to be done.",
+      "journal": "Our departure checklist is a fictional safety sequence. Agreeing with Emma does not clear the weather, fill supplies or prepare the crew. Each physical station must still finish its job.",
+      "sourceRefs": [
+        "NASA Science / Mars / Facts / Atmosphere",
+        "NASA/JPL Mars 2020 Landing Press Kit / Spacecraft / Biological Cleanliness"
+      ]
+    }
+  },
+  "crew": {
+    "leo": {
+      "speaker": "Jack / Engineer",
+      "title": "The welcome lamp",
+      "goal": "Finish a little welcome lamp before his first visiting crew goes home.",
+      "text": "Jack built the welcome lamp from spare casing. When the storm hits, he holds the backup line for the grow tray. He wants the next crew to find a steady light."
+    },
+    "nia": {
+      "speaker": "Chloe / Botanist",
+      "title": "A meal we grew together",
+      "goal": "Keep a tray alive so the departing crew can share something they helped grow.",
+      "text": "Chloe tied a blue string around the first seed tray. She keeps every growing note, including the disappointing ones. Dinner is her way of thanking the crew."
+    },
+    "mira": {
+      "speaker": "Emma / Commander",
+      "title": "Every name on the list",
+      "goal": "Bring a rested crew home with every name counted and every job handed over.",
+      "text": "Emma carries the crew's seat cards. Everyone comes home, she promises. Before departure she checks people, supplies and conditions. Her favorite sound is everyone answering the roll call."
+    },
+    "ari": {
+      "speaker": "Noah / Scientist",
+      "title": "A clue we can trust",
+      "goal": "Bring home a carefully recorded sample whose story scientists can trust.",
+      "text": "Noah calls a trustworthy clue his treasure. Every sample label leaves space for what we do not know yet, and for the name of the teammate who helped find it."
+    }
+  }
+}

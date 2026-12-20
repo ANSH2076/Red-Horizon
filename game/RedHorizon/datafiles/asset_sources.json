@@ -1,0 +1,21 @@
+{
+  "art": {
+    "source": "scripts/scr_red_horizon_draw/scr_red_horizon_draw.gml",
+    "creator": "Original project code-native pixel artwork",
+    "interpretation": "Original fictional Mars landscape, crew, lander and equipment drawn with standard GameMaker shapes. Separate full-screen factual NASA photographs are credited in nasa-photo-provenance.json; image bytes remain unchanged."
+  },
+  "font": {
+    "file": "DejaVuSans.ttf",
+    "source_url": "https://dejavu-fonts.github.io/",
+    "license_notice": "DejaVu-font-license.txt",
+    "interpretation": "Readable bundled UI font; license notice preserved.",
+    "record_id": "DejaVuSans.ttf / bundled DejaVu Sans",
+    "retrieved_utc": "2026-11-15",
+    "units": "Font asset; no scientific measurement units",
+    "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+  },
+  "science": {
+    "imported_nasa_datasets": [],
+    "interpretation": "Fuel, air status, battery, physics and timings are invented game balance values. Equipment is fictional. No telemetry or astronaut radiation dose is calculated."
+  }
+}

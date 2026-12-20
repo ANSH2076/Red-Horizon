@@ -1,0 +1,68 @@
+{
+  "stage": 8,
+  "name": "Martian Exploration",
+  "initialResources": {
+    "power": 42, "oxygen": 90, "water": 45, "food": 60, "fuel": 55,
+    "crewHealth": 100, "scienceScore": 0, "battery": 100, "spareParts": 7
+  },
+  "objects": {
+    "charge": { "x": 150, "y": 400, "label": "Drone charger" },
+    "shortRoute": { "x": 280, "y": 180, "label": "Short survey" },
+    "longRoute": { "x": 700, "y": 180, "label": "Long survey" },
+    "sample": { "x": 730, "y": 365, "label": "Martian dust sample" },
+    "cleanup": { "x": 485, "y": 320, "label": "Tracer vacuum" },
+    "exit": { "x": 850, "y": 450, "label": "Report discoveries" },
+    "facts": { "x": 110, "y": 190, "label": "Why protect samples?" }
+  },
+  "interactionRadius": 64,
+  "maxFrameSeconds": 0.05,
+  "messageSeconds": 6,
+  "routes": {
+    "short": { "label": "Short survey", "duration": 10, "batteryCost": 16, "scienceReward": 5 },
+    "long": { "label": "Long survey", "duration": 18, "batteryCost": 40, "scienceReward": 12 }
+  },
+  "charge": { "poweredDuration": 3, "manualDuration": 8, "powerCost": 5, "batteryCapacity": 100 },
+  "sample": { "duration": 4 },
+  "cleanup": {
+    "arena": { "left": 240, "right": 800, "top": 135, "bottom": 400 },
+    "radius": 20,
+    "shotLife": 0.3,
+    "scienceReward": 4,
+    "targets": [
+      { "id": "earth-tracer-a", "x": 330, "y": 220, "vx": 5, "vy": 3 },
+      { "id": "earth-tracer-b", "x": 460, "y": 175, "vx": -4, "vy": 4 },
+      { "id": "earth-tracer-c", "x": 620, "y": 230, "vx": 3, "vy": -4 },
+      { "id": "earth-tracer-d", "x": 735, "y": 325, "vx": -5, "vy": -3 },
+      { "id": "earth-tracer-e", "x": 375, "y": 355, "vx": 4, "vy": -3 }
+    ]
+  },
+  "science": {
+    "title": "Protect the clues from Mars",
+    "paragraphs": [
+      "NASA's Perseverance rover seals samples in tubes so scientists can study them in detail in the future. NASA also works to keep Earth contamination out of Martian samples.",
+      "The purple dots are pretend Earth-origin training tracer from our equipment. They are not Martian life or a real NASA contamination detector. Clear the tracer before sending the sealed Martian dust sample back to the base lab.",
+      "Our drone routes, sample seal, cleanup targets and science points are simplified game rules. There is no race against a dangerous timer."
+    ],
+    "sources": [
+      {
+        "title": "Mars 2020 Biological Cleanliness",
+        "url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/spacecraft/biological_cleanliness/",
+        "recordId": "Mars 2020 Landing Press Kit / Biological Cleanliness",
+        "retrieved": "2026-11-14",
+        "units": "Qualitative context; no numerical values imported",
+        "interpretation": "Keeping Earth-origin contamination out of Mars samples inspires the fictional tracer cleanup. Witness tubes monitor contamination; visible purple targets are entirely invented.",
+        "status": "Archived Mars 2020 landing press kit"
+      },
+      {
+        "title": "Mars Perseverance Rover and Sample Return",
+        "url": "https://science.nasa.gov/mission/mars-sample-return/perseverance-rover/",
+        "recordId": "NASA Science / Mars Sample Return / Mars Perseverance Rover",
+        "retrieved": "2026-11-14",
+        "units": "Qualitative context; no numerical values imported",
+        "interpretation": "Sealed sample tubes for future detailed analysis inspire a simplified automatic Martian dust collection and sealing step.",
+        "status": "NASA educational reference; game transport is fictional"
+      }
+    ],
+    "balanceLabel": "All battery and power units, route durations, science points, positions and tracer motion are invented game balance values. No NASA measurements determine these rules."
+  }
+}

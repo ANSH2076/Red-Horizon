@@ -1,0 +1,46 @@
+{
+  "creators": [
+    {
+      "name": "Shreyans",
+      "role": "Mission direction, opening and team integration"
+    },
+    {
+      "name": "Muskaan",
+      "role": "Solar panels and tethered exploration"
+    },
+    {
+      "name": "Aaditya",
+      "role": "Ice, water and oxygen systems"
+    },
+    {
+      "name": "Ansh",
+      "role": "Cabin leak, air and heating systems"
+    },
+    {
+      "name": "Sudarshan",
+      "role": "Greenhouse, exploration and Earth return"
+    }
+  ],
+  "attributions": [
+    {
+      "title": "Science and photographs",
+      "text": "NASA. Source records and individual photograph credits are collected in Sources / Citations.",
+      "href": "./CITATIONS.md",
+      "link": "Sources / Citations"
+    },
+    {
+      "title": "Original artwork, story and sound",
+      "text": "Original crew, outpost artwork, mission story and procedural equipment audio created for Red Horizon."
+    },
+    {
+      "title": "Coding assistance",
+      "text": "Codex by OpenAI."
+    },
+    {
+      "title": "Typeface",
+      "text": "Nunito. Copyright 2014 The Nunito Project Authors. SIL Open Font License 1.1.",
+      "href": "./fonts/OFL.txt",
+      "link": "Read the font license"
+    }
+  ]
+}

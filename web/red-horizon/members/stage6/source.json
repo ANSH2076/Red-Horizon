@@ -1,0 +1,45 @@
+{
+  "member": "kelvin",
+  "stage": 6,
+  "commit": "91033b1c4c34a033ccc60a954a7f621118677f62",
+  "status": "Original committed member handoff provenance retained below. Task adapted the browser integration for owner-authorized storm recovery on 2026-11-15; files are no longer byte-identical to that handoff.",
+  "files": [
+    {
+      "source": "/srv/gamedev/projects/kelvin/junior-astronaut-mission-trainer/src/state/GameState.js",
+      "git_path": "src/state/GameState.js",
+      "file": "GameState.js",
+      "sha256": "6e65e427e824c863c641e4116c68d16616bf9e5ef11888293f34179de9b13c37"
+    },
+    {
+      "source": "/srv/gamedev/projects/kelvin/junior-astronaut-mission-trainer/src/logic/spacewalk.js",
+      "git_path": "src/logic/spacewalk.js",
+      "file": "spacewalk.js",
+      "sha256": "5309ebf71f0768637a11017ce7fadf240aad6a117388b4c5b10470567ddbe0e3"
+    },
+    {
+      "source": "/srv/gamedev/projects/kelvin/junior-astronaut-mission-trainer/src/data/stage06.json",
+      "git_path": "src/data/stage06.json",
+      "file": "config.json",
+      "sha256": "25340c2af73589b599a37b3d9e8ed368cc102baef8581f60ab9a82fe1088147c"
+    }
+  ],
+  "adaptation": {
+    "date": "2026-11-15",
+    "reason": "Owner requested easy movement-based cleaning and an actual repair task.",
+    "changes": [
+      "Sheltered simulated gust all-clear gates EVA.",
+      "Entering a panel clears dust immediately.",
+      "Two separately simulated isolated connector faults require three shape-and-number cable matches each.",
+      "Connector boards pause suit drain; JSON and safe return/retry retain cable and dust progress.",
+      "Effective output subtracts an invented 30 percentage points per unrepaired connector; partial safe returns remain playable."
+    ],
+    "files": [
+      "GameState.js",
+      "spacewalk.js",
+      "config.js",
+      "config.json"
+    ],
+    "originalHashes": "The files array above records the original member handoff hashes, not adapted current bytes."
+  },
+  "revision_2026_11_15": "Owner-authorized less repetitive actions and visible state-driven animation; stage6 plug reinsertion; stage8 skippable9-second cruise/progress visuals. Original member paths/digests retained; other workspaces unchanged."
+}

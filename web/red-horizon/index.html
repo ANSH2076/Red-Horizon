@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171824">
+  <meta name="description" content="Touch down on Mars. Help a crew make a home. A story-led Junior Astronaut mission built by five teammates.">
+  <title>Red Horizon · Junior Astronaut</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world" tabindex="0" aria-label="Mars mission. Steer with A and D, thrust with Space. Walk with WASD or arrows, interact with E or Enter. Escape pauses. R retries the current checkpoint."></canvas>
+    <div id="letterbox-top" class="letterbox"></div><div id="letterbox-bottom" class="letterbox"></div>
+    <header id="flight-header" hidden>
+      <div id="chapter" data-difficulty="calm"><span id="stage-number">Stage 1</span><strong id="stage-title">Hello, Mars!</strong><span class="stage-status"><span id="stage-difficulty" aria-label="calm challenge">● ○ ○</span><span id="current-difficulty">Normal mission</span><span id="stage-rating" hidden></span></span></div>
+      <nav class="toolbar" aria-label="Game controls">
+        <button id="sound" class="icon-button" aria-pressed="false" aria-label="Mute sound" title="Sound"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 8c3 2 3 6 0 8M20 5c5 4 5 10 0 14"/></svg></button>
+        <button id="fullscreen" class="icon-button" aria-label="Enter fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
+        <button id="pause" class="icon-button" aria-label="Pause mission" title="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+      </nav>
+    </header>
+    <section id="title-screen" class="screen title-screen" aria-labelledby="title">
+      <div class="title-content">
+        <p class="eyebrow">JUNIOR ASTRONAUT</p>
+        <h1 id="title">RED<br><span>HORIZON</span></h1>
+        <button id="begin" class="primary-button"><span class="play-triangle"></span>Begin</button>
+
+        <p class="title-footnote">A little courage. A distant home.</p>
+      </div>
+      <nav class="title-links" aria-label="About the mission"><button id="title-credits" class="quiet-button">Our crew</button><button id="title-files" class="quiet-button">Mission files</button><a class="quiet-button" href="./CITATIONS.md" target="_blank" rel="noopener">Sources / Citations ↗</a></nav>
+    </section>
+    <section id="difficulty-screen" class="screen difficulty-screen" role="dialog" aria-modal="true" aria-labelledby="difficulty-heading" hidden>
+      <div class="difficulty-content"><p class="eyebrow">BEFORE WE LEAVE EARTH</p><h2 id="difficulty-heading">Choose your mission.</h2>
+        <div id="difficulty-cards" class="difficulty-cards">
+          <button id="difficulty-normal" data-difficulty="normal" aria-pressed="true"><span>START HERE</span><strong>Normal</strong><small></small></button>
+          <button id="difficulty-hard" data-difficulty="hard" aria-pressed="false"><span>A BIGGER CHALLENGE</span><strong>Hard</strong><small></small></button>
+          <button id="difficulty-extreme" data-difficulty="extreme" aria-pressed="false"><span>FOR A CAREFUL CREW</span><strong>Extreme</strong><small></small></button>
+        </div><p class="difficulty-help">Arrows choose · E / Enter launches</p><button id="difficulty-title" class="quiet-button">← Back to title</button>
+      </div>
+    </section>
+    <div id="caption" role="status" aria-live="polite"></div>
+    <div id="control-hint" aria-hidden="true"></div>
+    <button id="action-cue" type="button" hidden aria-keyshortcuts="E Enter"><kbd>E / Enter</kbd><span id="action-label"></span></button>
+    <button id="discovery-open" hidden aria-label="Learn more about your new NASA discovery"><strong id="discovery-title">✦ New discovery</strong><small id="discovery-fact"></small><span>Learn more ↗</span></button>
+<section id="s5-repair" class="s5-overlay" role="dialog" aria-modal="true" hidden aria-label="Fit the seal patch"><div class="repair-panel"><p class="eyebrow">KAPTON + EPOXY SEAL KIT</p><h2>Catch that hiss.</h2><p id="s5-patch-instruction"></p><div id="s5-patch-board"><div id="s5-patch-outline"></div><div id="s5-patch-piece" aria-label="Drag patch to align"></div><button data-tab="0" class="tab tab-one" aria-label="Secure tab 1">1</button><button data-tab="1" class="tab tab-two" aria-label="Secure tab 2">2</button><button data-tab="2" class="tab tab-three" aria-label="Secure tab 3">3</button></div><div class="patch-arrows"><button data-shift="-7,0" aria-label="Move patch left">←</button><button data-shift="0,-7" aria-label="Move patch up">↑</button><button data-shift="0,7" aria-label="Move patch down">↓</button><button data-shift="7,0" aria-label="Move patch right">→</button></div><button id="s5-confirm-patch" class="s5-primary">Fit patch →</button><button id="s5-cancel-patch" class="s5-secondary">Back to cabin</button><small>Game abstraction. Real sealants need proper curing and checks.</small></div></section>
+<section id="s5-systems" class="s5-overlay" role="dialog" aria-modal="true" hidden aria-label="Hands-on life support"><div class="station-panel">
+<p class="eyebrow" id="s5-station-eyebrow">OXYGEN GENERATION ASSEMBLY</p><h2 id="s5-station-title">Make breathing air.</h2>
+<p id="s5-station-supplies" class="station-supplies"></p>
+<div id="s5-oxygen-task">
+<div class="gas-diagram"><button id="s5-connect-water" class="connection">1 · Connect water</button><span class="pipe">→</span><div class="cell-stack">⚡<br><strong>CELL</strong></div><div id="s5-gas-paths" class="gas-paths"><span>O₂ → recycle</span><span>H₂ → cabin</span></div></div>
+<button id="s5-gas-route" class="connection">2 · Swap gas paths ⇄</button>
+<div class="meter-label"><span>LOW</span><strong>SPLIT IN GREEN</strong><span>HIGH</span></div><div class="station-meter" id="s5-cell-meter"><span class="green-zone"></span><i id="s5-cell-needle"></i></div>
+<button id="s5-split-batch" class="s5-primary">3 · Split a batch ⚡</button><p class="cost">Good batch: O₂ +12 · water −3 · battery −4</p>
+</div>
+<div id="s5-heat-task" hidden>
+<div class="thermal-diagram"><span class="blanket-symbol">▤<br>MLI WRAP ✓</span><button id="s5-connect-sensor" class="connection">1 · Connect sensor</button><span class="heater-symbol">≋<br>ELECTRIC HEATER</span></div>
+<div class="meter-label"><span>COLD</span><strong>LOCK IN GREEN</strong><span>HOT</span></div><div class="station-meter thermal-meter"><span class="green-zone"></span><i id="s5-heat-needle"></i></div>
+<div class="power-controls" role="group" aria-label="Heater power"><button data-power="0">OFF</button><button data-power="1">LOW · saves power</button><button data-power="2">BOOST · heats fast</button></div>
+<button id="s5-lock-heat" class="s5-primary">Lock thermostat ✓</button><p class="cost">BOOST, then LOW near green. Too hot trips the heater.</p>
+</div>
+<p id="s5-station-message" role="status" aria-live="polite"></p><button id="s5-close-system" class="s5-secondary">Back to cabin</button><small>NASA-inspired process · puzzle controls & meters are game rules</small>
+</div></section>
+<section id="s5-setback" class="s5-overlay" hidden><div class="panel"><p class="eyebrow">A CHANCE TO RETHINK</p><h2>Supplies ran low.</h2><p>Your crew is safe.<br>Try a smarter route from your checkpoint.</p><button id="s5-retry-setback" class="s5-primary">Retry checkpoint ↻</button></div></section>
+    <section id="story-screen" class="story-screen" role="dialog" aria-modal="true" hidden aria-labelledby="story-speaker" aria-describedby="story-text">
+      <div class="story-card">
+        <div class="story-voice"><canvas id="story-portrait" class="crew-portrait" width="160" height="160" aria-hidden="true"></canvas><span class="channel-light" aria-hidden="true"></span><h2 id="story-speaker">Crew channel</h2></div>
+        <p id="story-text"></p>
+        <div id="story-choices" class="story-choices" aria-label="Your choice"></div>
+        <span class="story-rest">Take your time. The crew is listening.</span>
+      </div>
+    </section>
+    <section id="pause-screen" class="screen veil" role="dialog" aria-modal="true" hidden aria-label="Mission paused">
+      <div class="menu">
+        <p class="eyebrow">TAKE YOUR TIME</p><h2>Paused</h2>
+        <button id="resume" class="primary-button"><span class="play-triangle"></span>Continue</button>
+        <button id="retry" class="menu-button">Retry checkpoint <span>↻</span></button>
+        <button id="files" class="menu-button">Discoveries &amp; crew log <span>↗</span></button>
+        <details id="pause-settings" class="pause-settings"><summary>Settings &amp; controls</summary>
+          <button id="hints" class="menu-button" aria-pressed="true">Control hints <span id="hints-value">Auto</span></button>
+          <p class="settings-note">Auto fades routine controls after the first three stages. Goals and important feedback stay visible.</p>
+          <button id="motion" class="menu-button" aria-pressed="false">Gentle motion <span id="motion-value">Off</span></button>
+          <label class="difficulty-label" for="pause-difficulty">Next mission <select id="pause-difficulty" aria-describedby="pause-difficulty-summary next-mission-note"><option value="normal">Normal</option></select></label>
+          <p id="pause-difficulty-summary" class="settings-note"></p><p id="next-mission-note" class="settings-note">Applies when you play again. Retrying keeps this mission’s difficulty.</p>
+          <div class="keys-help"><span><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move or steer</span><span><kbd>Space</kbd> Lander thrust</span><span><kbd>E</kbd> / <kbd>Enter</kbd> Use once to start or stop</span><span><kbd>Esc</kbd> Pause &nbsp; <kbd>R</kbd> Retry checkpoint</span></div>
+        </details>
+        <a class="menu-button" href="./CITATIONS.md" target="_blank" rel="noopener">Sources / Citations <span>↗</span></a>
+      </div>
+    </section>
+    <section id="finish-screen" class="screen finish-screen" hidden aria-label="Mission complete">
+      <div class="finish-content"><p class="eyebrow">EARTH. EVERYONE HOME.</p><h2>Hello, home.</h2><p id="finish-subtitle">And we did it together.</p>
+        <div id="ending-voices" class="ending-voices" aria-label="Messages from your crew"><canvas id="ending-portrait" width="160" height="160" aria-hidden="true"></canvas><div><strong id="ending-speaker">Mira · Commander</strong><p id="ending-line">We brought everyone home. That is a mission worth remembering.</p></div><button id="ending-next" class="quiet-button" aria-label="Read the next crew message">Next crew message →</button></div>
+        <p id="mission-stars" aria-label="Mission stars">★ ★ ★</p>
+        <div class="finish-actions"><button id="finish-certificate" class="primary-button">Your certificate <span aria-hidden="true">★</span></button><button id="finish-credits" class="primary-button">Meet the team <span>✦</span></button><button id="again" class="quiet-button">Play again ↻</button><button id="finish-files" class="quiet-button">Mission files</button><button id="finish-title" class="quiet-button">Title</button></div>
+      </div>
+    </section>
+    <section id="credits-screen" class="screen credits-screen" role="dialog" aria-modal="true" hidden aria-labelledby="credits-title">
+      <header class="credits-header"><h2 id="credits-title">Made together.</h2><button id="close-credits" class="icon-button" aria-label="Skip credits">×</button></header>
+      <div id="credits-viewport" tabindex="0" aria-label="Rolling creator and design credits. Scroll or use the next page button.">
+        <div id="credits-track" class="credits-content"><p class="eyebrow">FIVE MINDS. ONE MISSION.</p><h2>RED HORIZON</h2><p class="credits-intro">Created and designed together<br>NASA Space Apps · Junior Astronaut Mission Trainer</p>
+          <ul id="credits-team" class="credits-team"></ul><div id="credits-attributions"></div>
+          <p class="credits-final">For the explorers who ask<br>one more question.</p><p class="credits-thanks">Our crew, outpost, mission findings and resource values are fictional.<br>Thank you for bringing everyone home.</p>
+        </div>
+      </div>
+      <footer class="credits-controls"><div class="credits-playback"><button id="credits-previous" class="quiet-button">↑ Previous page</button><button id="credits-pause" class="menu-button" aria-pressed="false">Pause</button><button id="credits-next" class="quiet-button">Next page ↓</button><button id="credits-fast" class="quiet-button" aria-pressed="false">Faster</button><button id="credits-skip" class="quiet-button">Skip credits</button></div><p id="credits-reading-note"></p><div class="credits-destinations"><button id="credits-replay" class="primary-button">Another mission ↻</button><button id="credits-title-button" class="quiet-button">Title</button></div></footer>
+    </section>
+    <dialog id="completion-certificate" class="completion-certificate" aria-labelledby="certificate-title" aria-describedby="certificate-message certificate-encouragement">
+      <div class="certificate-border">
+        <p class="eyebrow">CERTIFICATE OF COMPLETION</p>
+        <div id="certificate-art" class="certificate-art"></div>
+        <h2 id="certificate-title" tabindex="-1" autofocus>Mission complete!</h2>
+        <p class="certificate-recipient">AWARDED TO OUR JUNIOR ASTRONAUT</p>
+        <p id="certificate-stars" class="certificate-stars" role="img" aria-label="Mission stars"></p>
+        <p id="certificate-message" class="certificate-message"></p>
+        <p id="certificate-encouragement" class="certificate-encouragement"></p>
+        <p class="certificate-signature">Red Horizon · Junior Astronaut Mission Trainer<br><small>Game achievement · Inspired by NASA science</small></p>
+        <p id="certificate-download-status" class="certificate-download-status" role="status" aria-live="polite"></p>
+        <div class="certificate-actions"><button id="certificate-close" class="primary-button">Back to our crew</button><button id="certificate-download" class="primary-button">Download certificate</button><button id="certificate-sound" class="quiet-button" aria-pressed="false">Sound: on</button></div>
+      </div>
+    </dialog>
+    <dialog id="mission-files">
+      <button id="close-files" class="icon-button close-button" aria-label="Close mission files">×</button>
+      <p class="eyebrow">YOUR MISSION NOTEBOOK</p><h2>A real place.<br>A possible future.</h2>
+      <nav class="files-tabs" aria-label="Mission notebook sections"><button id="files-discoveries" aria-pressed="true" aria-controls="files-science">Discoveries</button><button id="files-journal" aria-pressed="false" aria-controls="crew-journal">Crew log</button></nav>
+      <section id="files-science" aria-label="NASA discoveries"><p id="discovery-count"></p><div id="science-gallery" class="science-gallery"></div>
+      <details id="science-library" class="notebook-details"><summary>Explore more NASA science</summary><p class="notebook-note">Optional reading. These reference cards are available before you earn them.</p><div id="science-reference" class="science-gallery"></div></details>
+      <details class="notebook-details"><summary>About the archived Sun reports</summary><p id="donki-archive" class="archive-note"></p></details></section>
+      <section id="crew-journal" aria-label="Crew log" hidden><p class="notebook-note">The mission waits while you read. These are the people and choices you met along the way.</p><div id="journal-entries"></div></section>
+      <p class="citation-link"><a href="./CITATIONS.md" target="_blank" rel="noopener">All Sources / Citations ↗</a></p>
+      <p class="source-note">Curated NASA context, checked 14 to 15 November 2026. Fuel, batteries, repairs, and timing use game rules. No live readings or radiation dose. Audio represents stylized suit and equipment sound.</p>
+      <p class="source-note">Real NASA photographs are credited on each discovery. Our crew, Mars base and mission story are fictional. Explore the source links with a grown-up if you want to learn more.</p>
+    </dialog>
+    <dialog id="nasa-photo" aria-label="NASA photograph" aria-describedby="nasa-photo-fact">
+      <button id="nasa-photo-close" type="button" aria-label="Close NASA photo" title="Close">×</button>
+      <img id="nasa-photo-image" alt="">
+      <footer class="nasa-photo-footer">
+        <h2 id="nasa-photo-title" hidden></h2><p id="nasa-photo-fact"></p><p id="nasa-photo-caption" hidden></p><small id="nasa-photo-provenance" hidden></small>
+        <div class="nasa-photo-actions"><button id="nasa-photo-sound" type="button" aria-pressed="false">Mute sound</button><small id="nasa-photo-credit"></small><a id="nasa-photo-image-source" target="_blank" rel="noopener" hidden>Photo source ↗</a><button id="nasa-photo-journal" type="button" hidden>Mission journal</button><a id="nasa-photo-source" target="_blank" rel="noopener">Source ↗</a><button id="nasa-photo-continue" type="button">Continue <kbd>Enter / E</kbd></button></div>
+      </footer>
+    </dialog>
+    <noscript>This mission needs JavaScript enabled in a desktop browser.</noscript>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

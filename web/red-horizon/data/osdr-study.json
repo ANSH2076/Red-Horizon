@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "snapshotType": "curated NASA OSDR metadata excerpts; no omics reanalysis",
+  "recordId": "OSD-37",
+  "sourceUrl": "https://osdr.nasa.gov/osdr/data/osd/meta/37",
+  "studyUrl": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-37/",
+  "retrievedUtc": "2026-11-15T05:04:05.439958Z",
+  "sourceResponseSha256": "4bc25418e32e10fdf48df56409fae31571d39d564c8dd5bd02490cb80c36f5e6",
+  "sourceResponseBytes": 702944,
+  "studyVersion": 10,
+  "sourceFields": {
+    "title": "Comparison of the spaceflight transcriptome of four commonly used Arabidopsis thaliana ecotypes",
+    "identifier": "OSD-37",
+    "datasetDoi": "10.26030/zmwr-qf48",
+    "publicReleaseDate": "01-Nov-2015",
+    "mission": "SpaceX-4 / CRS-4",
+    "payload": "BRIC-19",
+    "assay": "RNA Sequencing (RNA-Seq)",
+    "descriptionReleaseCaveat": "This data release includes 48 out of 56 sample expression files with the remaining 8 files to be released at a later date.",
+    "descriptionEcotypeLabel": "Ler-2",
+    "sampleAndProtocolEcotypeLabel": "Ler-0",
+    "protocolGrowthDays": 8,
+    "protocolGroundDelayHours": 48,
+    "growthTemperatureCelsius": 24,
+    "lightRegimen": "continuous dark (no light) regimen",
+    "samples": [
+      {
+        "name": "Atha_Col-0_sl-pool_FLT_Rep1_R1-FL-A1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_FLT_Rep2_R1-FL-A4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_FLT_Rep3_R1-FL-B1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_FLT_Rep4_R1-FL-B4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_FLT_Rep5_R2-FL-A1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_FLT_Rep6_R2-FL-A4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_FLT_Rep7_R2-FL-B1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_FLT_Rep8_R2-FL-B4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_GC_Rep1_R1-GC-A1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_GC_Rep2_R1-GC-A4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_GC_Rep3_R1-GC-B1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_GC_Rep4_R1-GC-B4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_GC_Rep5_R2-GC-A1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_GC_Rep6_R2-GC-A4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_GC_Rep7_R2-GC-B1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Col-0_sl-pool_GC_Rep8_R2-GC-B4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Col-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_FLT_Rep1_R1-FL-C3",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_FLT_Rep2_R1-FL-D2",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_FLT_Rep3_R1-FL-D5",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_FLT_Rep4_R2-FL-C3",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_FLT_Rep5_R2-FL-D2",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_FLT_Rep6_R2-FL-D5",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_GC_Rep1_R1-GC-C3",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_GC_Rep2_R1-GC-D2",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_GC_Rep3_R1-GC-D5",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_GC_Rep4_R2-GC-C3",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_GC_Rep5_R2-GC-D2",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Cvi-0_sl-pool_GC_Rep6_R2-GC-D5",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Cvi-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_FLT_Rep1_R1-FL-C2",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_FLT_Rep2_R1-FL-C5",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_FLT_Rep3_R1-FL-D3",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_FLT_Rep4_R2-FL-C2",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_FLT_Rep5_R2-FL-C5",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_FLT_Rep6_R2-FL-D3",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_GC_Rep1_R1-GC-C2",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_GC_Rep2_R1-GC-C5",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_GC_Rep3_R1-GC-D3",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_GC_Rep4_R2-GC-C2",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_GC_Rep5_R2-GC-C5",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ler-0_sl-pool_GC_Rep6_R2-GC-D3",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ler-0"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_FLT_Rep1_R1-FL-C1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_FLT_Rep2_R1-FL-C4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_FLT_Rep3_R1-FL-D1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_FLT_Rep4_R1-FL-D4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_FLT_Rep5_R2-FL-C1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_FLT_Rep6_R2-FL-C4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_FLT_Rep7_R2-FL-D1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_FLT_Rep8_R2-FL-D4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Space Flight",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_GC_Rep1_R1-GC-C1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_GC_Rep2_R1-GC-C4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_GC_Rep3_R1-GC-D1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_GC_Rep4_R1-GC-D4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_GC_Rep5_R2-GC-C1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_GC_Rep6_R2-GC-C4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_GC_Rep7_R2-GC-D1",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ws-2"
+      },
+      {
+        "name": "Atha_Ws-2_sl-pool_GC_Rep8_R2-GC-D4",
+        "organism": "Arabidopsis thaliana",
+        "condition": "Ground Control",
+        "ecotype": "Ws-2"
+      }
+    ]
+  },
+  "curated": {
+    "organism": "Arabidopsis thaliana",
+    "studyTitle": "Comparison of the spaceflight transcriptome of four commonly used Arabidopsis thaliana ecotypes",
+    "assay": "RNA sequencing",
+    "mission": "ISS / SpaceX CRS-4, 2014",
+    "hardware": "BRIC-19 / Petri Dish Fixation Unit",
+    "ecotypes": [
+      "Col-0",
+      "Ws-2",
+      "Cvi-0",
+      "Ler-0"
+    ],
+    "growthDurationDays": 8,
+    "growthTemperatureCelsius": 24,
+    "lightRegimen": "continuous dark; this was not a crop-production greenhouse trial",
+    "flightCondition": "Seeds germinated and seedlings grew on the ISS in BRIC-PDFU hardware.",
+    "groundControlCondition": "Duplicate BRIC hardware in the ISS Environmental Simulator, reproducing the flight environmental conditions.",
+    "groundControlDelayHours": 48,
+    "sampleMetadataCounts": {
+      "Space Flight": 28,
+      "Ground Control": 28
+    },
+    "sampleMetadataCount": 56,
+    "units": "growth duration: days; temperature: degrees Celsius; control delay: hours; counts: sample metadata rows; transcript responses: qualitative, no expression values imported",
+    "supportedOutcome": "The linked primary publication reports shared and ecotype-specific transcript responses. Heat-shock-related transcripts increased and peroxidase transcripts decreased across the four ecotypes, consistent with stress-related responses. This is a gene-expression comparison, not a crop-yield result.",
+    "publication": {
+      "sourceUrl": "https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.1223",
+      "recordId": "DOI:10.1002/ajb2.1223 / PMID:30644539",
+      "abstractUrl": "https://pubmed.ncbi.nlm.nih.gov/30644539/",
+      "retrievedUtc": "2026-11-15",
+      "scopeRead": "Primary publication abstract, with NASA OSDR metadata; no independent RNA-seq reanalysis."
+    },
+    "interpretation": "A fair comparison keeps plant variety, hardware and growing conditions matched across flight and ground groups. The player checks labels before discussing a difference, then protects the fictional greenhouse.",
+    "limitations": [
+      "A small model-organism experiment in low Earth orbit does not establish Mars crop yield or that plants universally grow better in space.",
+      "Spaceflight includes multiple exposures; these comparisons do not isolate microgravity alone or provide an astronaut radiation dose.",
+      "The metadata description calls one ecotype Ler-2; the sample factors, protocol and publication use Ler-0. Both labels are retained rather than silently reconciled.",
+      "The description states 48 out of 56 expression files in that release. The 56 metadata rows are not claimed to be 56 available expression files or 56 independent biological replicates.",
+      "Dark-grown seedlings with supplied growth medium are not a recommendation to grow food crops without light.",
+      "The associated result is transcript abundance, not plant height, edible biomass, food safety or human health."
+    ]
+  },
+  "curatedSha256": "5264a6a99bf131f4ff82bd43b81548cc7a6590ac208c9e2461cea56f6067a5e0",
+  "sourceFieldsSha256": "f41b840904f6c98d10565d00cbe8d635c05c69b3fd5b5be9c2b110e9cc698a0b",
+  "archived": true,
+  "units": "growth duration: days; temperature: degrees Celsius; control delay: hours; counts: sample metadata rows; transcript responses: qualitative, no expression values imported",
+  "retentionNote": "Curated metadata and selected factual fields are retained, not the complete API response or raw RNA-seq reads. sourceResponseSha256 identifies the exact retrieved response bytes; curatedSha256 and sourceFieldsSha256 bind the retained JSON objects using recursively sorted keys and compact UTF-8 JSON.",
+  "interpretation": "A fair comparison keeps plant variety, hardware and growing conditions matched across flight and ground groups. The player checks labels before discussing a difference, then protects the fictional greenhouse.",
+  "limitations": "A small model-organism experiment in low Earth orbit does not establish Mars crop yield or that plants universally grow better in space. Spaceflight includes multiple exposures; these comparisons do not isolate microgravity alone or provide an astronaut radiation dose. The metadata description calls one ecotype Ler-2; the sample factors, protocol and publication use Ler-0. Both labels are retained rather than silently reconciled. The description states 48 out of 56 expression files in that release. The 56 metadata rows are not claimed to be 56 available expression files or 56 independent biological replicates. Dark-grown seedlings with supplied growth medium are not a recommendation to grow food crops without light. The associated result is transcript abundance, not plant height, edible biomass, food safety or human health."
+}

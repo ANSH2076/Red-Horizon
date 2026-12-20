@@ -1,0 +1,38 @@
+{
+  "member": "Ansh",
+  "source_file": "/srv/gamedev/projects/ansh/junior-astronaut-mission-trainer/web/stage5/stage5.js",
+  "sha256": "6c44ca241c5a037dfd71863e9ab6683edbec63e91b311280ce3d474bad30f3a5",
+  "authorization": "Task: merge both; top-down single-player2D",
+  "integration": "Imported upstream model is retained in web/stage5; integrated copy adds a root-owned hands-on repair completion helper sharing original success/discovery guards.",
+  "snapshot_date": "2026-11-14",
+  "renderer_source_file": "/srv/gamedev/projects/ansh/junior-astronaut-mission-trainer/web/stage5/stage5-draw.js",
+  "renderer_sha256": "4620d16b2dc4d94026f029604c4d97682c4c93571ea5df5d16e2d11c9be21ac2",
+  "stage5.js": {
+    "source": "web/stage5/stage5.js",
+    "sha256": "6c44ca241c5a037dfd71863e9ab6683edbec63e91b311280ce3d474bad30f3a5",
+    "source_commit": "de1dd99b375c82112f0de2333769531606813df2"
+  },
+  "stage5-draw.js": {
+    "source": "web/stage5/stage5-draw.js",
+    "sha256": "4620d16b2dc4d94026f029604c4d97682c4c93571ea5df5d16e2d11c9be21ac2",
+    "source_commit": "de1dd99b375c82112f0de2333769531606813df2"
+  },
+  "scr_stage5": {
+    "source": "/srv/gamedev/projects/ansh/junior-astronaut-mission-trainer/game/Stage5Leak/scripts/scr_stage5/scr_stage5.gml",
+    "sha256": "8a89f3048bc93ccf53bcc89f9a949f29b3954bc21426b524d44663ea7bd3527f"
+  },
+  "scr_stage5_draw": {
+    "source": "/srv/gamedev/projects/ansh/junior-astronaut-mission-trainer/game/Stage5Leak/scripts/scr_stage5_draw/scr_stage5_draw.gml",
+    "sha256": "3a993973af67b02c21414830debfb87b8655f631d4ce11b7703c525622c5de66"
+  },
+  "scr_stage5_tests": {
+    "source": "/srv/gamedev/projects/ansh/junior-astronaut-mission-trainer/game/Stage5Leak/scripts/scr_stage5_tests/scr_stage5_tests.gml",
+    "sha256": "c1f25c130320fba31169ac48b6eef795291c1ae9949d3672ce781d7a57c8c90a"
+  },
+  "ansh_source_commit": "de1dd99b375c82112f0de2333769531606813df2",
+  "task_cherry_pick": "cf10ce8",
+  "native_integration": "Imported native model retained; Task bridge owns hands-on task gates, shared movement, discovery journal and scene transitions.",
+  "upstream_sha256": "6c44ca241c5a037dfd71863e9ab6683edbec63e91b311280ce3d474bad30f3a5",
+  "local_sha256": "54fb2c2b6f201443249dde7862831a390558a9e4755c7788f6dee600c7ec501a",
+  "local_patch": "completeLeakRepair seals hull/fastens insulation only after the campaign close-up succeeds; original standalone hold controls remain."
+}
